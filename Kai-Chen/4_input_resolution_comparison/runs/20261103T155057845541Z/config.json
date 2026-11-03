@@ -1,0 +1,36 @@
+{
+  "sizes": [
+    224,
+    320
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 15,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "backbone": "EfficientNet-B0",
+  "strategy": "Freeze",
+  "loss": "unweighted cross entropy",
+  "augmentation": null,
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "frozen_backbone_statistics": "eval",
+  "split_sha256": "c70f8c9b1a659c22bf9e636cd079ead99a1bbd37512356f7a3badfd33e1a5d86",
+  "reference_notebook": "E:\\Microplastics-capstone\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\efficientnet_b0_bilinear_freeze_no_weighting_alpha_0.ipynb",
+  "selection": "validation macro-F1; earliest epoch on ties",
+  "torch": "2.14.0+cu130",
+  "python": "3.12.14",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+}
