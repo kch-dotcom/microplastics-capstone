@@ -1,0 +1,19 @@
+{
+  "config.json": "ced9feb28fad4883dafbdc5376e8ffada88fefedef97e89648f3db7f7c20ed16",
+  "group_check.json": "dde9d61dde11eb3b266251168b97d153f93e0e7ed95e5c7f67fd839bc7bc40ff",
+  "train_validation_manifest.csv": "3f0029ba65845dab785089a22cb3c6aa8992aab5f72dc167561a7d54f4888bce",
+  "excluded_duplicate_manifest.csv": "a08b831656c1f3985aef6aec7b9ade0da8119be6bb1327fdd529ccb52a00fc80",
+  "timing_manifest.csv": "cfe84d6e88bcdd853325cc07a7c812e38a84e120dd4d21c78c19929612be69de",
+  "preprocessing_timing.json": "5e02a39dbf0045e308a4aac314f827236ded04a68c7e6e268fe2034e364ffbbc",
+  "class_weights.csv": "b090e074450205fadebd77002722122f6c0eebec3f13fee4609af00236a79c1d",
+  "history.csv": "1dff32ed1bda4883341eef9b5e42451fa1b3d439b9dd25033d31e71bee165403",
+  "best_validation.json": "bd8b966a9cac8ba13d120fc7f5c5d85478d09d9d4333c264341902e38e14b388",
+  "best_model.pt": "ee4b713c0cddac933cb14eebc1c45b883e9da7a9113adac98a67fd01a95d0c7f",
+  "classification_report.csv": "3e94c3a6495f8cc2fc0c5da62572b734087fc34cfee1fc89944740612c3aa6a5",
+  "confusion_matrix.csv": "8fe9f1c016a14a48088e4a243c9eaba1da9b2d4da6f005f6a202627cc8c3a84b",
+  "confusion_matrix.png": "02f2e8214e8bbf0073a883d0903a7f28524d12a45fb3ddff37b59dde39993fa5",
+  "best_validation_predictions.csv": "ab89e888721006b9adc24e9c14d029400808535bfcd09782701e78081dc19469",
+  "resources.json": "0021a446b3b79904830b7f821670127e4902b6a42d304bc52d93be6a3095d2b3",
+  "result.json": "4eda110ce87e937d83fe8bec88f1e64fc4b7ee73cd16219919c2cbc867d22d71",
+  "result.csv": "51177b87305e1030eeef131f8df24fa376882f9edc358c9e814d06ef87544a37"
+}

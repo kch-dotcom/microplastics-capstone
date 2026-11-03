@@ -1,0 +1,2 @@
+method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
+Bicubic,43,20261026T171711Z_da4fe876,11,0.879012242560005,0.9421364985163204,0.9222158584056444

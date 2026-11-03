@@ -1,0 +1,30 @@
+{
+  "state": "completed",
+  "run_id": "20261026T181702Z_5192e91b",
+  "method": "Mitchell-Netravali",
+  "epochs_completed": 15,
+  "created_at": "2026-10-26T18:17:02.336056+00:00",
+  "updated_at": "2026-10-26T18:25:58.952838+00:00",
+  "phase": "saved",
+  "best_epoch": 5,
+  "required_files": [
+    "config.json",
+    "group_check.json",
+    "train_validation_manifest.csv",
+    "excluded_duplicate_manifest.csv",
+    "timing_manifest.csv",
+    "preprocessing_timing.json",
+    "class_weights.csv",
+    "history.csv",
+    "best_validation.json",
+    "best_model.pt",
+    "classification_report.csv",
+    "confusion_matrix.csv",
+    "confusion_matrix.png",
+    "best_validation_predictions.csv",
+    "resources.json",
+    "result.json",
+    "result.csv",
+    "artifact_checksums.json"
+  ]
+}

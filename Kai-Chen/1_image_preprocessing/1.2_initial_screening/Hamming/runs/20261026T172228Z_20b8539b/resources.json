@@ -1,0 +1,27 @@
+{
+  "preprocessing": {
+    "sample_seed": 42,
+    "count": 256,
+    "warmup": 5,
+    "repeats": 3,
+    "paths_sha256": "3817d6ffd7cd373122a4939a8c18908fcfa8586f4a68610213446d9434a2a45f",
+    "scope": "open_decode_RGB_border_median_pad_resize; no augmentation/tensor/write",
+    "round_seconds": [
+      2.3554941000184044,
+      2.3713998000021093,
+      2.4784925999992993
+    ],
+    "median_seconds": 2.3713998000021093,
+    "median_ms_per_image": 9.26328046875824,
+    "clock": "time.perf_counter",
+    "cache_generation_seconds": null,
+    "note": "OS page cache uncontrolled; no processed-image cache generated"
+  },
+  "cache_enabled": false,
+  "cache_generation_seconds": null,
+  "training_seconds": 496.87475589997484,
+  "training_scope": "sum of epoch train+validation; online preprocessing included; no checkpoint/plot IO",
+  "peak_gpu_allocated_bytes": 990615040,
+  "peak_gpu_reserved_bytes": 1270874112,
+  "gpu_memory_scope": "PyTorch process allocator, reset after model initialization"
+}

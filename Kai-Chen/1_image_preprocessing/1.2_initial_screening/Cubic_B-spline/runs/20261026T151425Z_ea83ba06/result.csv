@@ -1,0 +1,2 @@
+method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
+Cubic_B-spline,42,20261026T151425Z_ea83ba06,4,0.8414794338728474,0.8991097922848664,0.9063133565809748
