@@ -1,0 +1,72 @@
+{
+  "family": "SVM",
+  "index": 4,
+  "seed": 0,
+  "params": {
+    "C": 1.0,
+    "gamma_multiplier": 1.0,
+    "gamma": 0.00016281341566456414
+  },
+  "validation": {
+    "macro_f1": 0.8182114454287275,
+    "accuracy": 0.8887240356083086,
+    "balanced_accuracy": 0.8691078379693455,
+    "per_class": {
+      "hard": {
+        "precision": 0.9660633484162896,
+        "recall": 0.9046610169491526,
+        "f1-score": 0.9343544857768052,
+        "support": 472.0
+      },
+      "line": {
+        "precision": 0.8045977011494253,
+        "recall": 0.7954545454545454,
+        "f1-score": 0.8,
+        "support": 88.0
+      },
+      "pellet": {
+        "precision": 0.7752808988764045,
+        "recall": 0.9078947368421053,
+        "f1-score": 0.8363636363636363,
+        "support": 76.0
+      },
+      "foam": {
+        "precision": 0.5892857142857143,
+        "recall": 0.868421052631579,
+        "f1-score": 0.7021276595744681,
+        "support": 38.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        427,
+        17,
+        20,
+        8
+      ],
+      [
+        3,
+        70,
+        0,
+        15
+      ],
+      [
+        7,
+        0,
+        69,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        33
+      ]
+    ]
+  },
+  "model_sha256": "e3303c4bf74121e1be8f97ad6a5c5850d25397a431f5a07e666af74053df56cf",
+  "validation_sha256": "5297e6b51f571796b166e77a7a89814d43fbd071411720e6bd990459ab220844",
+  "fit_and_validation_seconds": 496.2936364000052,
+  "train_entries": 10616,
+  "directory": "candidates\\SVM\\config04\\seed0"
+}

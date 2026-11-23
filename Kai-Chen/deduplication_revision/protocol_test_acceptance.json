@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "negative_checks": [
+    "path traversal",
+    "wrong upstream dataset",
+    "old cache identity",
+    "changed cache bytes",
+    "changed manifest"
+  ],
+  "subset_counts": true
+}

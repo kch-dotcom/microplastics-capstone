@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "training_cases": 90,
+  "input_images_hashed": 4100,
+  "identical_baseline_manifests": true,
+  "raw_pixel_cache_only": true
+}

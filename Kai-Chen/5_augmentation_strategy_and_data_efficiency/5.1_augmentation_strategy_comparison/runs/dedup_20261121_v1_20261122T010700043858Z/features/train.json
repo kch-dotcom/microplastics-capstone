@@ -1,0 +1,9 @@
+{
+  "seconds": 7.3953624999994645,
+  "computed_views": 7194,
+  "unused_train_hard_views": "NaN; never read",
+  "direct_logits_match_cached": true,
+  "frozen_backbone_sha256": "36156e6b5f4b1a92e802088aab4da7935900f2e2bf49ad84f921cc65d5c4e370",
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "array_sha256": "23e80d3a67c28c0104500a63232c59a7ae253015d64be2a8cd6afe47d32cee0f"
+}

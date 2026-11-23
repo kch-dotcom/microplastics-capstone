@@ -1,0 +1,6 @@
+{
+  "phase": "training",
+  "epoch": 15,
+  "seed": 44,
+  "validation_macro_f1": 0.8749779720689395
+}

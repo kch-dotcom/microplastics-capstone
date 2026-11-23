@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "smoke_only": true,
+  "code_sha256": "374fdf3c9bdf7af2ecf4ada3332ef52626e47eebf2fa19a2ddb1334a1b7eddd7",
+  "stages": {
+    "2": "E:\\Microplastics-capstone\\2_method_exploration\\smoke_runs\\dedup_smoke_20261121_v2",
+    "3": "E:\\Microplastics-capstone\\3_class_imbalance_handling\\smoke_runs\\dedup_smoke_20261121_v2",
+    "4": "E:\\Microplastics-capstone\\4_input_resolution_comparison\\smoke_runs\\dedup_smoke_20261121_v2",
+    "5.1": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.1_augmentation_strategy_comparison\\smoke_runs\\dedup_smoke_20261121_v2",
+    "5.2": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.2_data_efficiency_experiment\\smoke_runs\\dedup_smoke_20261121_v2",
+    "5.3": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.3_fine_tuning_comparison\\smoke_runs\\dedup_smoke_20261121_v2"
+  },
+  "test_evaluations": 0,
+  "base_matrix_code_sha256": "562ad90a6273d7f96acb627bfeb3f3586601f6aad345c0f44f04e7e876eacb0f",
+  "frozen_to_finetune_transition_checks": [
+    "E:\\Microplastics-capstone\\deduplication_revision\\cache_transition_smoke\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\2_random_oversampling\\Balance_to_majority\\seed42",
+    "E:\\Microplastics-capstone\\deduplication_revision\\cache_transition_smoke\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_90\\seed42",
+    "E:\\Microplastics-capstone\\deduplication_revision\\cache_transition_smoke\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\2_random_oversampling\\Balance_to_majority\\seed42",
+    "E:\\Microplastics-capstone\\deduplication_revision\\cache_transition_smoke\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_90\\seed42"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "phase": "complete",
+  "utc": "2026-11-22T01:12:32.204301+00:00",
+  "completed_training_runs": 24,
+  "selected_scheme": "U1",
+  "best_augmented_unbalanced": "U2",
+  "selection_uses_test": false,
+  "selection_basis": "primary 15-cycle original-only validation",
+  "matched_schemes": [
+    "U1",
+    "U2",
+    "B"
+  ],
+  "balanced_reuse_verified": true,
+  "matched_ranking_reversal": false,
+  "total_elapsed_seconds": 332.16063209999993
+}

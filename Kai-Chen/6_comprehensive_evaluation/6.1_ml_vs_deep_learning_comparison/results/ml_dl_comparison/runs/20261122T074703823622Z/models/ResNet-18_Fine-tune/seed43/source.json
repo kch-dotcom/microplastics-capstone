@@ -1,0 +1,5 @@
+{
+  "directory": "E:\\Microplastics-capstone\\2_method_exploration\\runs\\dedup_20261121_v1\\cases\\Bilinear\\ResNet-18\\Fine-tune\\size224\\seed43",
+  "checkpoint": "E:\\Microplastics-capstone\\2_method_exploration\\runs\\dedup_20261121_v1\\cases\\Bilinear\\ResNet-18\\Fine-tune\\size224\\seed43\\best.pt",
+  "checkpoint_sha256": "ad507c02b4d67b6fd194893a919ec1d548515a773d4221a7b4258f9dfb142333"
+}

@@ -1,2 +1,0 @@
-method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
-Hamming,42,20261026T150536Z_3a81ecc5,7,0.8622802013891327,0.9317507418397626,0.9147828643256832

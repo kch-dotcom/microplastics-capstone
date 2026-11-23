@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "project": "E:\\Microplastics-capstone",
+  "archive": "E:\\Microplastics-capstone_archive\\project_cleanup_20261122T200936780107Z",
+  "archived_files_verified": 22572,
+  "unchanged_protected_files_verified": 5993,
+  "historical_comparison_csvs_retained": 52,
+  "recipe_sources_retained": 46,
+  "new_notebooks": 6,
+  "formal_training_repeated": false,
+  "git_metadata_modified": false,
+  "validation": {
+    "passed": true,
+    "notebooks": [
+      {
+        "path": "1_image_preprocessing/1_image_preprocessing.ipynb",
+        "executed_code_cells": 5,
+        "embedded_images": 2
+      },
+      {
+        "path": "2_method_exploration/2_method_exploration.ipynb",
+        "executed_code_cells": 10,
+        "embedded_images": 1
+      },
+      {
+        "path": "3_class_imbalance_handling/3_class_imbalance_handling.ipynb",
+        "executed_code_cells": 10,
+        "embedded_images": 1
+      },
+      {
+        "path": "5_augmentation_strategy_and_data_efficiency/5.1_augmentation_strategy_comparison/5.1_augmentation_strategy_comparison.ipynb",
+        "executed_code_cells": 12,
+        "embedded_images": 1
+      },
+      {
+        "path": "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/5.2_data_efficiency_experiment.ipynb",
+        "executed_code_cells": 12,
+        "embedded_images": 1
+      },
+      {
+        "path": "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/5.3_fine_tuning_comparison.ipynb",
+        "executed_code_cells": 13,
+        "embedded_images": 2
+      }
+    ],
+    "entry_links_verified": 36,
+    "runtime_sources_verified": 46,
+    "historical_csvs_verified": 52,
+    "dataset": {
+      "dataset_version": "deduplicated_v1",
+      "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+      "manifest_sha256": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a",
+      "classes": [
+        "hard",
+        "line",
+        "pellet",
+        "foam"
+      ],
+      "train_counts": {
+        "hard": 1746,
+        "line": 477,
+        "pellet": 317,
+        "foam": 114
+      },
+      "split_counts": {
+        "train": 2654,
+        "test": 772,
+        "validation": 674
+      },
+      "preprocessing": "RGB; median-border square padding; Pillow Bilinear",
+      "historical_test_access": true
+    },
+    "current_fits": {
+      "2": 27,
+      "3": 108,
+      "4": 6,
+      "5.1": 24,
+      "5.2": 90,
+      "5.3": 90
+    },
+    "runtime_recipes_loaded": 45,
+    "derived_320_cache_verified": true,
+    "stage6_archive_reference_verified": true,
+    "before_bytes": 30054085722,
+    "after_bytes": 10863736232,
+    "before_files": 46257,
+    "after_files": 23797,
+    "archived_bytes": 19196444216,
+    "archive": "E:\\Microplastics-capstone_archive\\project_cleanup_20261122T200936780107Z",
+    "formal_training_repeated": false
+  },
+  "cleanup_plan": "E:\\Microplastics-capstone_archive\\project_cleanup_20261122T200936780107Z\\cleanup_plan.json",
+  "existing_protocol_checks": {
+    "bilinear_images_pixel_verified": 4100,
+    "preprocessing_check_passed": true,
+    "screening_runs_verified": 21,
+    "shared_data_contract_passed": true
+  }
+}

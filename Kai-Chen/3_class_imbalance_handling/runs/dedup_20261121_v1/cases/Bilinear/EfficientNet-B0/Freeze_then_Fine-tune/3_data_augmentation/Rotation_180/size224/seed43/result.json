@@ -1,0 +1,135 @@
+{
+  "dataset_version": "deduplicated_v1",
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "manifest_sha256": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a",
+  "classes": [
+    "hard",
+    "line",
+    "pellet",
+    "foam"
+  ],
+  "train_counts": {
+    "hard": 1746,
+    "line": 477,
+    "pellet": 317,
+    "foam": 114
+  },
+  "split_counts": {
+    "train": 2654,
+    "test": 772,
+    "validation": 674
+  },
+  "preprocessing": "RGB; median-border square padding; Pillow Bilinear",
+  "historical_test_access": true,
+  "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+  "recipe_sha256": "de7b9bd415ce3e9b3080e98aeb2f41f29027a43a0db53a2d394c709b1a937329",
+  "backbone": "EfficientNet-B0",
+  "strategy": "Freeze_then_Fine-tune",
+  "seed": 43,
+  "image_size": 224,
+  "epochs": 15,
+  "schedule": [
+    [
+      5,
+      true,
+      0.001
+    ],
+    [
+      10,
+      false,
+      0.0001
+    ]
+  ],
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "pretrained_weights": "ImageNet1K_V1",
+  "criterion_weights": null,
+  "normalization": "ImageNet",
+  "smoke_only": false,
+  "evaluation_views": [
+    "original"
+  ],
+  "augment_train_only": true,
+  "train_entries": 3562,
+  "initial_state_sha256": "58b126494e2991e69ea6ea56562bb5d565f7e6c2d166cc9efb088899e8c1a166",
+  "code_sha256": "374fdf3c9bdf7af2ecf4ada3332ef52626e47eebf2fa19a2ddb1334a1b7eddd7",
+  "source_hashes": {
+    "dataset_protocol.py": "da9598f80b731b5a61d73007b5731c98d6a445eb5db86ed3e50a4a162e8faa10",
+    "dedup_workflow.py": "374fdf3c9bdf7af2ecf4ada3332ef52626e47eebf2fa19a2ddb1334a1b7eddd7"
+  },
+  "python": "3.12.14",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "tf32": false,
+  "amp": false,
+  "execution": "float32 feature cache during frozen epochs; full image forward during fine-tuning",
+  "weight_alpha": 0.0,
+  "augmentation": "Rotation_180",
+  "oversampling": false,
+  "best_epoch": 6,
+  "validation": {
+    "macro_f1": 0.9304714367960124,
+    "accuracy": 0.9599406528189911,
+    "balanced_accuracy": 0.9612409780228692,
+    "per_class": {
+      "hard": {
+        "precision": 0.9934497816593887,
+        "recall": 0.9639830508474576,
+        "f1-score": 0.978494623655914,
+        "support": 472.0
+      },
+      "line": {
+        "precision": 0.9418604651162791,
+        "recall": 0.9204545454545454,
+        "f1-score": 0.9310344827586207,
+        "support": 88.0
+      },
+      "pellet": {
+        "precision": 0.8795180722891566,
+        "recall": 0.9605263157894737,
+        "f1-score": 0.9182389937106918,
+        "support": 76.0
+      },
+      "foam": {
+        "precision": 0.8085106382978723,
+        "recall": 1.0,
+        "f1-score": 0.8941176470588236,
+        "support": 38.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        455,
+        5,
+        10,
+        2
+      ],
+      [
+        2,
+        81,
+        0,
+        5
+      ],
+      [
+        1,
+        0,
+        73,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        38
+      ]
+    ],
+    "loss": 0.1266561716529665
+  },
+  "train_updates": 1680,
+  "total_train_reads": 53430,
+  "training_seconds": 185.7121327999921,
+  "checkpoint_sha256": "d5d18cabc070d2ae6ae084138995969e1e06dcfe7fa6d01e158dede010afe1f6",
+  "frozen_backbone_unchanged": false,
+  "classifier_updated": true,
+  "backbone_updated": true
+}

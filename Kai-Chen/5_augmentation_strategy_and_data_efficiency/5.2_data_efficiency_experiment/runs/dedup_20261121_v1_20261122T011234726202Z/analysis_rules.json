@@ -1,0 +1,9 @@
+{
+  "primary_metric": "original-only per-original macro-F1",
+  "sample_standard_deviation_ddof": 1,
+  "fraction_selection": "describe all six measured fractions; no unplanned saturation or minimum acceptable threshold",
+  "scheme_selection_per_fraction": "within .005 of maximum mean validation macro-F1, prefer fewer entries then lower SD",
+  "relative_delta": "same seed and same scheme, metric(percent)-metric(100)",
+  "adjacent_gain": "same seed and scheme, higher fraction minus adjacent lower fraction",
+  "test_gate": "locked checkpoints and validation CSVs; test scores do not affect model or scheme choices"
+}

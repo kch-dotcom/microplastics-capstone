@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "conditions": 8,
+  "reused_dl_runs": 18,
+  "selected_ml_fits": 4,
+  "ml_models_reloaded": 4,
+  "validation_rows_per_fit": 674,
+  "test_rows_per_fit": 772,
+  "independent_prediction_metric_checks": 44,
+  "train_only_scaler_verified": true,
+  "historical_test_access": true,
+  "new_ml_test_after_lock": true
+}

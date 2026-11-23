@@ -1,0 +1,12 @@
+{
+  "recorded_after_acceptance": true,
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "canonical_manifest": "E:\\Microplastics-capstone\\1_image_preprocessing\\1.3_image_dataset\\deduplication\\dataset_manifest.csv",
+  "canonical_manifest_sha256": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a",
+  "phase1_selection": "E:\\Microplastics-capstone\\1_image_preprocessing\\selection.json",
+  "phase1_audit": "E:\\Microplastics-capstone\\deduplication_revision\\stage1_full_check.json",
+  "upstream_run": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.2_data_efficiency_experiment\\runs\\dedup_20261121_v1_20261122T011234726202Z",
+  "inherits_trained_weights": false,
+  "design": "retained predeclared experiment matrix",
+  "paired_freeze_baseline": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.2_data_efficiency_experiment\\runs\\dedup_20261121_v1_20261122T011234726202Z"
+}

@@ -1,0 +1,222 @@
+{
+  "validation_ranking": [
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "size": 224,
+      "validation_mean": 0.9397312505818124,
+      "validation_std": 0.004433614165050438
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "size": 224,
+      "validation_mean": 0.9395025688277047,
+      "validation_std": 0.005430492013189934
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "size": 224,
+      "validation_mean": 0.9329380793146438,
+      "validation_std": 0.009642028886593944
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "size": 224,
+      "validation_mean": 0.9329157561114544,
+      "validation_std": 0.013390105497702308
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "size": 224,
+      "validation_mean": 0.9303179330633409,
+      "validation_std": 0.023110257560488918
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_vertical_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9279622772759862,
+      "validation_std": 0.0028708174630586287
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9271595980246575,
+      "validation_std": 0.002699588978386973
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_horizontal_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9267708601161249,
+      "validation_std": 0.006157454625656508
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9256847963410867,
+      "validation_std": 0.0064247602273090005
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "size": 224,
+      "validation_mean": 0.9242624489621051,
+      "validation_std": 0.005438552014895277
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_rotation_90.ipynb",
+      "size": 224,
+      "validation_mean": 0.9234898300409324,
+      "validation_std": 0.0016593481428929277
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/mobilevit_small_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "size": 224,
+      "validation_mean": 0.9234365947661969,
+      "validation_std": 0.006335530231354584
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/mobilevit_small_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9226914391147831,
+      "validation_std": 0.020979050176461327
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_rotation_270.ipynb",
+      "size": 224,
+      "validation_mean": 0.9226765689663458,
+      "validation_std": 0.003139477820938496
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_rotation_180.ipynb",
+      "size": 224,
+      "validation_mean": 0.9225128475372992,
+      "validation_std": 0.0024842305797469224
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "size": 224,
+      "validation_mean": 0.9188667136279761,
+      "validation_std": 0.008709943348318492
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/mobilevit_small_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9178362721402568,
+      "validation_std": 0.0021576204869989558
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/mobilevit_small_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "size": 224,
+      "validation_mean": 0.9159364834298612,
+      "validation_std": 0.007933978666298074
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "size": 224,
+      "validation_mean": 0.9117216632361044,
+      "validation_std": 0.014284243199494898
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "size": 224,
+      "validation_mean": 0.9105787710309327,
+      "validation_std": 0.004698399819379314
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_270/resnet18_bilinear_freeze_rotation_270.ipynb",
+      "size": 224,
+      "validation_mean": 0.9090329748352365,
+      "validation_std": 0.001972676953268025
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Vertical_flip/resnet18_bilinear_freeze_vertical_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.9089738669453067,
+      "validation_std": 0.003949832435372106
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_90/resnet18_bilinear_freeze_rotation_90.ipynb",
+      "size": 224,
+      "validation_mean": 0.9051444186711329,
+      "validation_std": 0.004505645964053572
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_180/resnet18_bilinear_freeze_rotation_180.ipynb",
+      "size": 224,
+      "validation_mean": 0.9030981786796498,
+      "validation_std": 0.003360680624206596
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "size": 224,
+      "validation_mean": 0.9025100846820772,
+      "validation_std": 0.0008670206104474871
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/No_weighting_alpha_0/resnet18_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "size": 224,
+      "validation_mean": 0.9016678127687744,
+      "validation_std": 0.005678081495560795
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Horizontal_flip/resnet18_bilinear_freeze_horizontal_flip.ipynb",
+      "size": 224,
+      "validation_mean": 0.8988170541961074,
+      "validation_std": 0.004877790570372279
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "size": 224,
+      "validation_mean": 0.898645943316437,
+      "validation_std": 0.003946324828680436
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Light_weighting_alpha_0.5/resnet18_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "size": 224,
+      "validation_mean": 0.8916886029595311,
+      "validation_std": 0.002714964673206663
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/mobilevit_small_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "size": 224,
+      "validation_mean": 0.8905994832245989,
+      "validation_std": 0.017054720898413804
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "size": 224,
+      "validation_mean": 0.8864434450472823,
+      "validation_std": 0.008478079317991865
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/2_random_oversampling/Balance_to_majority/resnet18_bilinear_freeze_balance_to_majority.ipynb",
+      "size": 224,
+      "validation_mean": 0.8816069725513813,
+      "validation_std": 0.0010353738118493788
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_balance_to_majority.ipynb",
+      "size": 224,
+      "validation_mean": 0.8784725547650472,
+      "validation_std": 0.006993536985787592
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Current_weighting_alpha_1/resnet18_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "size": 224,
+      "validation_mean": 0.8751873212222852,
+      "validation_std": 0.01462122650026144
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "size": 224,
+      "validation_mean": 0.8668524250086765,
+      "validation_std": 0.00363559265450764
+    },
+    {
+      "recipe": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/mobilevit_small_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "size": 224,
+      "validation_mean": 0.8460851391688172,
+      "validation_std": 0.01547446887985446
+    }
+  ],
+  "uses_test": false,
+  "retained_matrix": true
+}

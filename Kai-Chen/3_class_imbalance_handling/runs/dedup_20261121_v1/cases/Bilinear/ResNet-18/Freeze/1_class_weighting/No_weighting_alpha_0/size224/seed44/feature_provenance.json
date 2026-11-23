@@ -1,0 +1,11 @@
+{
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "backbone_sha256": "b7eb3807d269e07dc62843db7dc15769858f499abdee3f954092824fadfca614",
+  "backbone": "ResNet-18",
+  "size": 224,
+  "normalization": "ImageNet",
+  "dtype": "float32",
+  "cache": "E:\\Microplastics-capstone\\deduplication_revision\\frozen_features\\a42756121832b085f66a40511c65d5ac73f482649e6323978162f0d21572a081\\features.npy",
+  "array_sha256": "e7ceaf741be3e32df56ce02f4934ccc78666d686f56847c6c16c3ae86913f10c",
+  "test_features_computed": false
+}

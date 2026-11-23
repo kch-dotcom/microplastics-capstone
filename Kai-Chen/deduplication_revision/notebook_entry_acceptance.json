@@ -1,0 +1,374 @@
+{
+  "passed": true,
+  "notebooks": 46,
+  "files": [
+    {
+      "path": "2_method_exploration/Bilinear/EfficientNet-B0/Fine-tune/efficientnet_b0_fine_tune_only_bilinear.ipynb",
+      "before": "886102fb5d160a9fef38bccd4a5df39257dd9af899aed5cfaab8a3827a37055e",
+      "after": "f69019cc90159bd3dbde416bad0a5d09d6f9285b2ca35e87db7ba52dcff21a0e",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\EfficientNet-B0\\Fine-tune\\efficientnet_b0_fine_tune_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/EfficientNet-B0/Freeze/efficientnet_b0_freeze_only_bilinear.ipynb",
+      "before": "2c634f7eaedcb0d669d9cd50d6211b2910ad67e5ad3a094c55ac9b01bc106a53",
+      "after": "af1da286598878f2a2a80ef067924a56d4dc4c18a26719a0f5ff066af5b2e95b",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\EfficientNet-B0\\Freeze\\efficientnet_b0_freeze_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/efficientnet_b0_transfer_learning_bilinear.ipynb",
+      "before": "c084f75150344425e5c497f4c7e21b57e53b1be8ade14ec24ee4027afbb64ba6",
+      "after": "8abfb28930c2dc272efa093a70389b2451c1e0f220d2299a562595b954e2441b",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\efficientnet_b0_transfer_learning_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/MobileViT-Small/Fine-tune/mobilevit_small_fine_tune_only_bilinear.ipynb",
+      "before": "f21332b588a5816d0355f40a73f878eda1d44f092bb05cd50fe1d8f629d630ff",
+      "after": "6231dc88a170f7e1918ab815680304700b86e9a0aa88e0588907e13353c07600",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\MobileViT-Small\\Fine-tune\\mobilevit_small_fine_tune_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/MobileViT-Small/Freeze/mobilevit_small_freeze_only_bilinear.ipynb",
+      "before": "c5b895009f16417c65c91b5e55f79b7bbca76d50f79a4b073f9f40dc0d5fa926",
+      "after": "5fa72f5ad921c46fe5bf566a37295844fe0b803c38f0b210205bd447c33379ec",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\MobileViT-Small\\Freeze\\mobilevit_small_freeze_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/mobilevit_small_transfer_learning_bilinear.ipynb",
+      "before": "2adbc342ea9d23d0793fec824795be1268a624c9707a01c28e32f946d750ff72",
+      "after": "a4d48a0ef6d3f19fa0a277cc069f0f4f2ee62d71898e2ac4703a624d68dca244",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\mobilevit_small_transfer_learning_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/ResNet-18/Fine-tune/resnet18_fine_tune_only_bilinear.ipynb",
+      "before": "66777f25c1c93c138cb3750e5088add55e84fcefc3f2d428725f84ce3a32467a",
+      "after": "7ea95078ae7972994ac3adffb1fef77eed77647c0f7a070fd4e35e2285aa868e",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\ResNet-18\\Fine-tune\\resnet18_fine_tune_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/ResNet-18/Freeze/resnet18_freeze_only_bilinear.ipynb",
+      "before": "fa03f405b3b2d8a7822d766b8a945939d0d6e1653a208dbab0a50e77e9f0685e",
+      "after": "ec47a659acfe9ebdd9e06cdaa5939f5936363859bc994706bcaffc16f3881b07",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\ResNet-18\\Freeze\\resnet18_freeze_only_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "2_method_exploration/Bilinear/ResNet-18/Freeze_then_Fine-tune/resnet18_transfer_learning_bilinear.ipynb",
+      "before": "8482b91d897ffc92e1a101e4d28802039f5ac8322db1d8db332c183c6a7034d5",
+      "after": "c36d181f589df952b245c142edd839829d11a96b456facdb5701a4236ecf6943",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\2_method_exploration\\Bilinear\\ResNet-18\\Freeze_then_Fine-tune\\resnet18_transfer_learning_bilinear.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "before": "81be2cf5b4e99beb7296e0ed4733438beec97b38ebf6495580fde96db1b586e7",
+      "after": "39c23e2702dd9a49f015980ab9024724b9141dbf17d2a2280ada9fed053bc094",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\Current_weighting_alpha_1\\efficientnet_b0_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "before": "ab6a74962119182235c4aa3673dec44f39700be5a2f19895b4ae1ee7d66d1e5c",
+      "after": "ce04e086438d3a7941226a06123ecb40e76f9038bf8561e913372bc2bed9b4e4",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\Light_weighting_alpha_0.5\\efficientnet_b0_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "before": "dab54fb8d7fd20fef187191e63952b8cc29bec3b45a4898efb025baea29c9778",
+      "after": "ebaac61a8b5828cd9ff19987890b960bab38b3ff379328c2ee59325cd323492e",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\efficientnet_b0_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_balance_to_majority.ipynb",
+      "before": "e19b36ba561184bc71c9fe7fe0bcc2885869a71cd2c369a907881c1eb0bc67e2",
+      "after": "7cd96dd96135326f1433de88c0d9a2bd554189da2744d287df4d3e36308da7b7",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\2_random_oversampling\\Balance_to_majority\\efficientnet_b0_bilinear_freeze_balance_to_majority.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_horizontal_flip.ipynb",
+      "before": "5721a4c3f87f951d1b3d3c3b8e9cc2934edf7019b631e4c4b9a0d64fc1d17e96",
+      "after": "4faad632bfbe4fe6606ace9998a438b8f93263e837cecd82fa5d01a1a8debb78",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\3_data_augmentation\\Horizontal_flip\\efficientnet_b0_bilinear_freeze_horizontal_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_rotation_180.ipynb",
+      "before": "e3179882cb8b5f6c3f496eb0873111adc470f1128e5622b9c6dea77b585fc01d",
+      "after": "483fdf7da7099710f712deb6bcfcee574d423a8c3458269c47e23a5233ea82c0",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\3_data_augmentation\\Rotation_180\\efficientnet_b0_bilinear_freeze_rotation_180.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_rotation_270.ipynb",
+      "before": "4b23ae03f28bbeb5235aea005858377b341420dd7c9253c3f5aac0de0cc1aec6",
+      "after": "de030d57112f365a7af6d278ebaa216acf38937455a857a5b8d33d5af31e3061",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\3_data_augmentation\\Rotation_270\\efficientnet_b0_bilinear_freeze_rotation_270.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_rotation_90.ipynb",
+      "before": "652ea3d8659ca33827a45b4fa846ed6b12f4e048deb61a5c2c60c9dccfe5af52",
+      "after": "c61391c6572d866c0f311827bce333845debe8eb1da2177d1165ccee59dfd2aa",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\3_data_augmentation\\Rotation_90\\efficientnet_b0_bilinear_freeze_rotation_90.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_vertical_flip.ipynb",
+      "before": "4dd1da9de634a9bffd3ac6102b2558f064208869b18a830c784eec7c82fc9730",
+      "after": "336d585463b4ab9d8e693088800015d8aa0f2fd630c30615f837294ba3c725ae",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze\\3_data_augmentation\\Vertical_flip\\efficientnet_b0_bilinear_freeze_vertical_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "before": "a44dc0dff5b844953a1910b91a0b3fd432c2087c6183f3b6f18b127e4dab1f3a",
+      "after": "9783616020a031326b2ddf3ef5d74d91d73c54f662fbb2e7ac250be55d29bb19",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\1_class_weighting\\Current_weighting_alpha_1\\efficientnet_b0_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "before": "594a238f5bb0d8306f1b66c6035cd86a331681d1e697c4114558c5e109291bff",
+      "after": "b531982b816b9e2daf83d0d082a250d662ec6c612a5620140abcde1ebfa4a836",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\1_class_weighting\\Light_weighting_alpha_0.5\\efficientnet_b0_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "before": "a8f50005ad3c7c9076d0b947ef0b90b9108456e6bdc308b33f971ea125fe88aa",
+      "after": "cd2c4713f4c420f9aaf6be95f625bfab20bc9276555a1d08708041f31c2a56e6",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\1_class_weighting\\No_weighting_alpha_0\\efficientnet_b0_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "before": "f45b967ec4a42e02f5522f52f55b452f864c91fdf389ad7fc62a238c9c73d69e",
+      "after": "1c6ec0e6e0cd67e31ac196d8fc136c67fb8656a26dcdfa0dc9cfb368fabce315",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\2_random_oversampling\\Balance_to_majority\\efficientnet_b0_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "before": "263a19cf1a0b84e1696a1ec5c5307f930750bbbe8a90837d4c2466284333a474",
+      "after": "23e4b739945fbd567e2d72d144997cfccb89dad4701254b467f05800a25a4078",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Horizontal_flip\\efficientnet_b0_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "before": "19745c7aa6a79ffc0d01d2d68bd494c11b569ab8c603daeb6809fa40557d6611",
+      "after": "399bb72bf020708465300c2d5d5eca09f401c143190249318ebf66041b65c2da",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_180\\efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "before": "05426790962171def0aeefd95764f58563b57c9b4753e1c41fd0e7e184d0d5b3",
+      "after": "928fcd547575a7b3600dbef42c791b387d807dc3000cb9b9f4fab51cc23cd2ab",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_270\\efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "before": "faab423453623987d205dfb05a70986fea46f0c81bb3f6077d7b01c88218d0a1",
+      "after": "a6d9a1743eb65fb38d176abac97dea051b143608cc6121692273087da925b66b",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_90\\efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "before": "6d83854d636d67509b24e352e9b86b8873ac66210f679352adc3b1ee32929a82",
+      "after": "6506219c8ef1a7d399455e1a4ae1f50048dbd43c7ee9dfdf3c62adf8f5454c51",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\EfficientNet-B0\\Freeze_then_Fine-tune\\3_data_augmentation\\Vertical_flip\\efficientnet_b0_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/mobilevit_small_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "before": "455d956faea10be186f60b1c1c02ad46895f7c664b32da88380dedc0559f8214",
+      "after": "0c0548f8722ecdfc95934c8df44bdc1acab662dce071e4760698c3d68afab3e3",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\1_class_weighting\\Current_weighting_alpha_1\\mobilevit_small_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/mobilevit_small_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "before": "cf1e7256da02e241dadc8498386647bdf53df51adb7419c0ad2fc6643bef0ae0",
+      "after": "7c0a286fe36635eae09ffd815d5f946ed3de17d6b2c824a3f0beaab52e38f65c",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\1_class_weighting\\Light_weighting_alpha_0.5\\mobilevit_small_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/mobilevit_small_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "before": "7c94edc4f892e010915c8401d2885252069aa60fc552e4857f0e97b72674471b",
+      "after": "82bd2626b99116bbfac9f6208885407150e2e6fa4ccb3cc0f32c2d9f66446f26",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\1_class_weighting\\No_weighting_alpha_0\\mobilevit_small_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/mobilevit_small_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "before": "c32dabb4689d29f2bea5c7e40aa7c2f087ddb46cd67b77c5049158da208f9274",
+      "after": "b2e339effd2527edbe752366e6b325f7ff401d83621d412641b80e2eec2ac352",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\2_random_oversampling\\Balance_to_majority\\mobilevit_small_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/mobilevit_small_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "before": "45a6a0742969de57a42b0bf643b1427f65eddfda5adab1fe442d41063343654a",
+      "after": "410876855f39176319fd280593aa065af748a9a93d868c5f8aee80e2d93b0a04",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Horizontal_flip\\mobilevit_small_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "before": "f140629fa113d8d05618805a5e9c6a88bd44a28b8340919bb5508caff0db8fb1",
+      "after": "e11fc1c392f103e8ee92950697aa3d68ca69cfd1ecf3e3287864169731504fce",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_180\\mobilevit_small_bilinear_freeze_then_fine-tune_rotation_180.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "before": "d53975070d4c322c484ff12f60f0b291f575104421ca320192f090c9d143c7ce",
+      "after": "b8d5162bccd30fb50919296e70c0635182bdc792c93a82c5971f107e15d80744",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_270\\mobilevit_small_bilinear_freeze_then_fine-tune_rotation_270.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "before": "0bde01fa5930a5b8794fbe36e2f266ddc021c7929a01f557c0e82d8e8ed8208a",
+      "after": "de45609041beb739092ba7d35fc0b9295091f64f16ba2d1cac18b59a57170c6a",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Rotation_90\\mobilevit_small_bilinear_freeze_then_fine-tune_rotation_90.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/mobilevit_small_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "before": "85186f556b09e7605773a0835a7db7340da83b37c5869a8b48a9d14dd4324584",
+      "after": "741a06c3a06ef6fbf6125cde87ee97e5e369a10d6c79e6b2103d09c48a412b62",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\MobileViT-Small\\Freeze_then_Fine-tune\\3_data_augmentation\\Vertical_flip\\mobilevit_small_bilinear_freeze_then_fine-tune_vertical_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Current_weighting_alpha_1/resnet18_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "before": "6b1cbedbec379baf2dfdc7e7df377c6438f893f1c652b0c7cc0f1b0e947bec4c",
+      "after": "d65751edb4f462e75d4dba4b42cc1b18e0ccfaba28122293376d071b4b36209d",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\1_class_weighting\\Current_weighting_alpha_1\\resnet18_bilinear_freeze_current_weighting_alpha_1.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Light_weighting_alpha_0.5/resnet18_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "before": "804b5a2c9c05b8f0ae1d2266afbe9a14045046a30b0868fbe0eb2d91347a1589",
+      "after": "d625c611ad998be6029e06eb8ef11ae00bf1a88103f30cbc4aa37eb8a828de91",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\1_class_weighting\\Light_weighting_alpha_0.5\\resnet18_bilinear_freeze_light_weighting_alpha_0.5.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/No_weighting_alpha_0/resnet18_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "before": "b63235294c55083be7e2a281dd591a7047d9cc0d3f43af39b67db45f7eb8770c",
+      "after": "414e65f42adfbb4aff2930f4ad230f66445e928cb04c45af0522f5c446d358b1",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\resnet18_bilinear_freeze_no_weighting_alpha_0.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/2_random_oversampling/Balance_to_majority/resnet18_bilinear_freeze_balance_to_majority.ipynb",
+      "before": "b77cd7e9b4423ec63426db0f9363d1d6a37ca431329e11a52e46b60d076208e8",
+      "after": "2d5cca5edaa4c5168c0186cf8ed6858870f3673336e11ee3cf01a2907c3a6be1",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\2_random_oversampling\\Balance_to_majority\\resnet18_bilinear_freeze_balance_to_majority.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Horizontal_flip/resnet18_bilinear_freeze_horizontal_flip.ipynb",
+      "before": "a195a2d127a4f4a9ec6a1f7b12fc69d8172fe82eebbc5619c93bdbee9bbdf792",
+      "after": "5bdece1c57bb891a97c9c4958d2e236692474c3aa1e1207d2e623b8966624785",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\3_data_augmentation\\Horizontal_flip\\resnet18_bilinear_freeze_horizontal_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_180/resnet18_bilinear_freeze_rotation_180.ipynb",
+      "before": "ef122576df10dd9aa18ce486b2b73cdb717bdab601b2d3a931b0be35af713161",
+      "after": "24cf0123ec2482449132c71cf65d0f2fe7ae791e00256a241449df88602e0b5f",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\3_data_augmentation\\Rotation_180\\resnet18_bilinear_freeze_rotation_180.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_270/resnet18_bilinear_freeze_rotation_270.ipynb",
+      "before": "714c60748b2f6687e2d052790ff4fa3c66064db099c06e0c30de4d89abb08bb4",
+      "after": "0d19dd86f6ecae3e78da6bce6cf80f5ece8743d7b4165531131f76b1671b5cff",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\3_data_augmentation\\Rotation_270\\resnet18_bilinear_freeze_rotation_270.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_90/resnet18_bilinear_freeze_rotation_90.ipynb",
+      "before": "e618ea9d5ec3ff26c6f9ae69dec6bc42df82edaab875991ec7b9e70f38ba5db8",
+      "after": "b2cac3e8d640de0744a665116cf2004d26181b2e017301e067af8404b09b7883",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\3_data_augmentation\\Rotation_90\\resnet18_bilinear_freeze_rotation_90.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Vertical_flip/resnet18_bilinear_freeze_vertical_flip.ipynb",
+      "before": "d2a6334b128424fbaa0f4e267756bbd1f72e381b924e1a3c1fa7acf2bd25f9e1",
+      "after": "0892adfb41f17b7c2e026ba0548bdb23aae9fca189b6773285ad84d385bd29d2",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\3_class_imbalance_handling\\Bilinear\\ResNet-18\\Freeze\\3_data_augmentation\\Vertical_flip\\resnet18_bilinear_freeze_vertical_flip.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    },
+    {
+      "path": "4_input_resolution_comparison/efficientnet_b0_freeze_bilinear_resolution_224_vs_320.ipynb",
+      "before": "03e5d433cb99ebed41ce15c64eb5a6bfe8dd68a8c67f9b529e91afaaf8185b78",
+      "after": "bcdc701b668518b93ac77cb51509e09d14e489ec4c151f59107d3cc23039484e",
+      "backup": "E:\\Microplastics-capstone\\deduplication_revision\\code_revisions\\20261121T211019Z\\4_input_resolution_comparison\\efficientnet_b0_freeze_bilinear_resolution_224_vs_320.ipynb",
+      "schema_validated_without_warnings": true,
+      "root_resolved_from_shared_workspace": true
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "created_utc": "20261121T192120Z",
+  "archive": "E:\\Microplastics-capstone_archive\\project_cleanup_20261122T200936780107Z\\history\\pre_deduplication_migration_20261121T192120Z",
+  "files": {
+    "5_augmentation_strategy_and_data_efficiency/5.1_augmentation_strategy_comparison/dataset_handling/augmentation_comparison.py": {
+      "before": "413ba65a5a46a00c1ab7346bda1c90af2ed7321f4b8615b7e367aadc166ab419",
+      "after": "998cc9c347baa17832d9224b5cb95dfd1018c443f0d643c8852c8d6db933bcf6"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.1_augmentation_strategy_comparison/dataset_handling/dataset_handling_comparison.py": {
+      "before": "cccb3fef686701835f4bd1627dd9571a5b6e9b988efabe2acc744ae725fab1c4",
+      "after": "79cecc834c047aa08acde803af1dac21482ca7c4f351c63910ea601f6e60504e"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.1_augmentation_strategy_comparison/dataset_handling/original_only_reports.py": {
+      "before": "eb8a38de271b59bbdab245dc7816db5c5fd7e74d5c575d1dc90316ccbaef1506",
+      "after": "a1a604e6b8feb273bc0a769d2878c0ffc3aa95c6cfa70bd2289ae77ac189fe1a"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/all_schemes/augmentation_comparison.py": {
+      "before": "413ba65a5a46a00c1ab7346bda1c90af2ed7321f4b8615b7e367aadc166ab419",
+      "after": "998cc9c347baa17832d9224b5cb95dfd1018c443f0d643c8852c8d6db933bcf6"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/all_schemes/dataset_handling_comparison.py": {
+      "before": "cccb3fef686701835f4bd1627dd9571a5b6e9b988efabe2acc744ae725fab1c4",
+      "after": "79cecc834c047aa08acde803af1dac21482ca7c4f351c63910ea601f6e60504e"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/all_schemes/data_efficiency_all_schemes.py": {
+      "before": "d83e89aa512e8eb00e0b357bb8117bf77c994d8a9d43edaf203940fbbaad3203",
+      "after": "8ccf6e3822e42a060a46ebe9ad4256857525b1fdd56676754845e9c960885d14"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/all_schemes/data_efficiency_experiment.py": {
+      "before": "cd384467deac9242ec790fe61963bcb2c28131d27dc1f26fb71ef7b6984b0002",
+      "after": "f757f6c38949df4da22e104256e580a5a00ff44ec664b46d1acdc1130c256159"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.2_data_efficiency_experiment/all_schemes/original_only_reports.py": {
+      "before": "eb8a38de271b59bbdab245dc7816db5c5fd7e74d5c575d1dc90316ccbaef1506",
+      "after": "a1a604e6b8feb273bc0a769d2878c0ffc3aa95c6cfa70bd2289ae77ac189fe1a"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/augmentation_comparison.py": {
+      "before": "413ba65a5a46a00c1ab7346bda1c90af2ed7321f4b8615b7e367aadc166ab419",
+      "after": "998cc9c347baa17832d9224b5cb95dfd1018c443f0d643c8852c8d6db933bcf6"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/check_original_only_protocol.py": {
+      "before": "b7cd26cf6b10e394b81f274a1e570273bf9b842d69ea3a786760b9edf8aeee18",
+      "after": "5770f29b3530e3213c64766a149d3fbf59d0829f594175da8209c54819f1e3df"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/dataset_handling_comparison.py": {
+      "before": "cccb3fef686701835f4bd1627dd9571a5b6e9b988efabe2acc744ae725fab1c4",
+      "after": "79cecc834c047aa08acde803af1dac21482ca7c4f351c63910ea601f6e60504e"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/data_efficiency_all_schemes.py": {
+      "before": "f2ae12938d50e911bcd379291425242613bc4bda76dd24b238bf415aa320050c",
+      "after": "376ef9ad320fc2f4bd791153d9fa73e0430d19d077bb8b6b76b81607f59d6114"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/data_efficiency_experiment.py": {
+      "before": "cd384467deac9242ec790fe61963bcb2c28131d27dc1f26fb71ef7b6984b0002",
+      "after": "f757f6c38949df4da22e104256e580a5a00ff44ec664b46d1acdc1130c256159"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/fine_tune_comparison.py": {
+      "before": "8771f5995c3e8ed79699c2f6f728e8eb94a353e7ef6751c05ec542e72c7904df",
+      "after": "b9a306d58a0beafdd1b98f67482fa9fcdb9b2da2a52fe2b17c2cf3f209c5fb43"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/original_only_reports.py": {
+      "before": "eb8a38de271b59bbdab245dc7816db5c5fd7e74d5c575d1dc90316ccbaef1506",
+      "after": "a1a604e6b8feb273bc0a769d2878c0ffc3aa95c6cfa70bd2289ae77ac189fe1a"
+    },
+    "5_augmentation_strategy_and_data_efficiency/5.3_fine_tuning_comparison/runner/rebuild_train_only_augmentation.py": {
+      "before": "bdd0c8d2a61943b8e635dfe989a3b0638b5e439d70d6197c2a72d2d13af22ef0",
+      "after": "5770f29b3530e3213c64766a149d3fbf59d0829f594175da8209c54819f1e3df"
+    },
+    "dataset_protocol.py": {
+      "before": null,
+      "after": "da9598f80b731b5a61d73007b5731c98d6a445eb5db86ed3e50a4a162e8faa10"
+    },
+    "dedup_workflow.py": {
+      "before": null,
+      "after": "cf4feb70c87572b080809de94b38830f48019780c693ccd4a1ada84755023fe4"
+    },
+    "test_dedup_protocol.py": {
+      "before": null,
+      "after": "e668ada91a1c330aa4db10e730b63bf27783cda2412aa92a1cbae6a3f4c3dd2d"
+    },
+    "2_method_exploration/Bilinear/EfficientNet-B0/Fine-tune/efficientnet_b0_fine_tune_only_bilinear.ipynb": {
+      "before": "dc197b1dc7b27e40048e2ec7f84fa3821adbdbcaec6ac64257411e92230e929c",
+      "after": "886102fb5d160a9fef38bccd4a5df39257dd9af899aed5cfaab8a3827a37055e"
+    },
+    "2_method_exploration/Bilinear/EfficientNet-B0/Freeze/efficientnet_b0_freeze_only_bilinear.ipynb": {
+      "before": "af866f7b12f1c587f907e1be06d21245e41f4d04d7abb20d728c0d182b355550",
+      "after": "2c634f7eaedcb0d669d9cd50d6211b2910ad67e5ad3a094c55ac9b01bc106a53"
+    },
+    "2_method_exploration/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/efficientnet_b0_transfer_learning_bilinear.ipynb": {
+      "before": "c723a982ab4a1b417aac29479202492d43b27d04a96e0c91c8b0187240da2e26",
+      "after": "c084f75150344425e5c497f4c7e21b57e53b1be8ade14ec24ee4027afbb64ba6"
+    },
+    "2_method_exploration/Bilinear/MobileViT-Small/Fine-tune/mobilevit_small_fine_tune_only_bilinear.ipynb": {
+      "before": "a0dfd60c59a81c479d5cecb97acd6b37ab2bc2f09a990a3a92870d533d3d2a38",
+      "after": "f21332b588a5816d0355f40a73f878eda1d44f092bb05cd50fe1d8f629d630ff"
+    },
+    "2_method_exploration/Bilinear/MobileViT-Small/Freeze/mobilevit_small_freeze_only_bilinear.ipynb": {
+      "before": "191caf6e6aedcb8ef8cf2e328104ce08a80c085d1cd58c810d1e7768f1d8dd56",
+      "after": "c5b895009f16417c65c91b5e55f79b7bbca76d50f79a4b073f9f40dc0d5fa926"
+    },
+    "2_method_exploration/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/mobilevit_small_transfer_learning_bilinear.ipynb": {
+      "before": "45e854d15811751f231a1d3470d5cb168f365eacb835e374e7e14e9227fb6fdc",
+      "after": "2adbc342ea9d23d0793fec824795be1268a624c9707a01c28e32f946d750ff72"
+    },
+    "2_method_exploration/Bilinear/ResNet-18/Fine-tune/resnet18_fine_tune_only_bilinear.ipynb": {
+      "before": "deed6a859b8af5208fd1caffd887a1b6c9bf2f98fe1c2abd14daf1cbf60baf95",
+      "after": "66777f25c1c93c138cb3750e5088add55e84fcefc3f2d428725f84ce3a32467a"
+    },
+    "2_method_exploration/Bilinear/ResNet-18/Freeze/resnet18_freeze_only_bilinear.ipynb": {
+      "before": "1e2a0050494c8057f768bb41e491397d70cbadbb139e50310fca683d9388eb12",
+      "after": "fa03f405b3b2d8a7822d766b8a945939d0d6e1653a208dbab0a50e77e9f0685e"
+    },
+    "2_method_exploration/Bilinear/ResNet-18/Freeze_then_Fine-tune/resnet18_transfer_learning_bilinear.ipynb": {
+      "before": "e9f349cacd7b43c313a614df3ec96edfbe430856e38fe34a316bedd30623a74e",
+      "after": "8482b91d897ffc92e1a101e4d28802039f5ac8322db1d8db332c183c6a7034d5"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_current_weighting_alpha_1.ipynb": {
+      "before": "96d5b003540f0f7c8241b8458bd1ad95257d3598334505ed41631487da44ddb7",
+      "after": "81be2cf5b4e99beb7296e0ed4733438beec97b38ebf6495580fde96db1b586e7"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_light_weighting_alpha_0.5.ipynb": {
+      "before": "65aa5d5e8d084e76a3c4ecaf84ebff09e00862a3d210162eba55fe05c4d3464c",
+      "after": "ab6a74962119182235c4aa3673dec44f39700be5a2f19895b4ae1ee7d66d1e5c"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_no_weighting_alpha_0.ipynb": {
+      "before": "f4428b31745f552b80170a26bffb1a8d7311d03cb48c1e477c6eee508a205ffa",
+      "after": "dab54fb8d7fd20fef187191e63952b8cc29bec3b45a4898efb025baea29c9778"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_balance_to_majority.ipynb": {
+      "before": "2c8d062ff206b173b27d4ee477f92ca3ab57d0075d929d8973b67ab9bf02622d",
+      "after": "e19b36ba561184bc71c9fe7fe0bcc2885869a71cd2c369a907881c1eb0bc67e2"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_horizontal_flip.ipynb": {
+      "before": "b133aa2854b5b143738a2fa972b4389a22ef5416131d55c23ce1be230bae218d",
+      "after": "5721a4c3f87f951d1b3d3c3b8e9cc2934edf7019b631e4c4b9a0d64fc1d17e96"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_rotation_180.ipynb": {
+      "before": "424b303f1f1f2c79061d6c1305b4e56273b9ed7089de9453e1866f45bdf43b0c",
+      "after": "e3179882cb8b5f6c3f496eb0873111adc470f1128e5622b9c6dea77b585fc01d"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_rotation_270.ipynb": {
+      "before": "b5251eeb011941e346778450386c23a194d679e895d9804b4fc77be65421eb5c",
+      "after": "4b23ae03f28bbeb5235aea005858377b341420dd7c9253c3f5aac0de0cc1aec6"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_rotation_90.ipynb": {
+      "before": "472f55216ae1b5f46ec761353a13765bb7285cf439c81f183963831f796765ed",
+      "after": "652ea3d8659ca33827a45b4fa846ed6b12f4e048deb61a5c2c60c9dccfe5af52"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_vertical_flip.ipynb": {
+      "before": "77ab1152a91a041e670b39d044558c48f6a9af8d8d5bbe39fb7c3e792bc0231f",
+      "after": "4dd1da9de634a9bffd3ac6102b2558f064208869b18a830c784eec7c82fc9730"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/efficientnet_b0_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb": {
+      "before": "f12e71dfd7629d210477afc0d15a8f64fbc63ff524c2a4da070a9d3bf5f06e35",
+      "after": "a44dc0dff5b844953a1910b91a0b3fd432c2087c6183f3b6f18b127e4dab1f3a"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/efficientnet_b0_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb": {
+      "before": "4af04a9c9afab5b64476a18a2fa12bf93ef31ab919eee06bd0848d6563c20015",
+      "after": "594a238f5bb0d8306f1b66c6035cd86a331681d1e697c4114558c5e109291bff"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/efficientnet_b0_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb": {
+      "before": "f60f53d892a30f39d548284138aca901a6d59d530a82430dca29357581fe2bb7",
+      "after": "a8f50005ad3c7c9076d0b947ef0b90b9108456e6bdc308b33f971ea125fe88aa"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/efficientnet_b0_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb": {
+      "before": "7c719471ab4457a951c482d9f33c534db8addce880680d8a0e91bcc9f5244af9",
+      "after": "f45b967ec4a42e02f5522f52f55b452f864c91fdf389ad7fc62a238c9c73d69e"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb": {
+      "before": "0102674e24bf147f86b6ac8dcce4cef30615b33e9b4cb066da6c73e2de433de2",
+      "after": "263a19cf1a0b84e1696a1ec5c5307f930750bbbe8a90837d4c2466284333a474"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_180.ipynb": {
+      "before": "de7b9bd415ce3e9b3080e98aeb2f41f29027a43a0db53a2d394c709b1a937329",
+      "after": "19745c7aa6a79ffc0d01d2d68bd494c11b569ab8c603daeb6809fa40557d6611"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_270.ipynb": {
+      "before": "c678a0fbed16ad872ffe37867df2ef6cca1208dca53056008ea3ad69b8ec92bd",
+      "after": "05426790962171def0aeefd95764f58563b57c9b4753e1c41fd0e7e184d0d5b3"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/efficientnet_b0_bilinear_freeze_then_fine-tune_rotation_90.ipynb": {
+      "before": "a156d32e3ed4e996613a2da1f8b36aeb44dbbd9231ac1f7a00d85fc91d13217e",
+      "after": "faab423453623987d205dfb05a70986fea46f0c81bb3f6077d7b01c88218d0a1"
+    },
+    "3_class_imbalance_handling/Bilinear/EfficientNet-B0/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/efficientnet_b0_bilinear_freeze_then_fine-tune_vertical_flip.ipynb": {
+      "before": "6c735a337fc47ede5a3ef67cfb8fb5b87c3229210aca56b1fa24954049a49b38",
+      "after": "6d83854d636d67509b24e352e9b86b8873ac66210f679352adc3b1ee32929a82"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Current_weighting_alpha_1/mobilevit_small_bilinear_freeze_then_fine-tune_current_weighting_alpha_1.ipynb": {
+      "before": "dcda9ff298bbb66b7ff9f0fe2641bf878360bc7955d892a26e85dcfc5c5b151d",
+      "after": "455d956faea10be186f60b1c1c02ad46895f7c664b32da88380dedc0559f8214"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/Light_weighting_alpha_0.5/mobilevit_small_bilinear_freeze_then_fine-tune_light_weighting_alpha_0.5.ipynb": {
+      "before": "d24655eae8eb30c08d6bc1e953636ab2ed065aeb320eed561690b30f848762fd",
+      "after": "cf1e7256da02e241dadc8498386647bdf53df51adb7419c0ad2fc6643bef0ae0"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/1_class_weighting/No_weighting_alpha_0/mobilevit_small_bilinear_freeze_then_fine-tune_no_weighting_alpha_0.ipynb": {
+      "before": "4cfb3dad1329d9fd58138d1476fc7f2fc3fe7e2c3aaa93e93f30f64266050a64",
+      "after": "7c94edc4f892e010915c8401d2885252069aa60fc552e4857f0e97b72674471b"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/2_random_oversampling/Balance_to_majority/mobilevit_small_bilinear_freeze_then_fine-tune_balance_to_majority.ipynb": {
+      "before": "3178c6c325e82b96d51a5c89e04b41b3ed66f46928108c027934db83610c834e",
+      "after": "c32dabb4689d29f2bea5c7e40aa7c2f087ddb46cd67b77c5049158da208f9274"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Horizontal_flip/mobilevit_small_bilinear_freeze_then_fine-tune_horizontal_flip.ipynb": {
+      "before": "3f6454def4bbaeafe8951afeaa9611ee17da17309fa58fa3d45eff284ce7e458",
+      "after": "45a6a0742969de57a42b0bf643b1427f65eddfda5adab1fe442d41063343654a"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_180/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_180.ipynb": {
+      "before": "1e4e5e0df5e96c1f32eb3efef3b777df7b6fa1837642df7c283b3dd34f7bc122",
+      "after": "f140629fa113d8d05618805a5e9c6a88bd44a28b8340919bb5508caff0db8fb1"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_270/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_270.ipynb": {
+      "before": "e8781710f6434595fb9df737fef0a6a39f6a8c9504f9d56e7a909fb75f9fa6c5",
+      "after": "d53975070d4c322c484ff12f60f0b291f575104421ca320192f090c9d143c7ce"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Rotation_90/mobilevit_small_bilinear_freeze_then_fine-tune_rotation_90.ipynb": {
+      "before": "90b707b8211eb80d885652e6dc9283ab0d8b830327cc40d7c66fa612e7181eb4",
+      "after": "0bde01fa5930a5b8794fbe36e2f266ddc021c7929a01f557c0e82d8e8ed8208a"
+    },
+    "3_class_imbalance_handling/Bilinear/MobileViT-Small/Freeze_then_Fine-tune/3_data_augmentation/Vertical_flip/mobilevit_small_bilinear_freeze_then_fine-tune_vertical_flip.ipynb": {
+      "before": "90f3467448b5de10b4dd831ba65ba793d4b888cc03c8e2416078bdd0a1800924",
+      "after": "85186f556b09e7605773a0835a7db7340da83b37c5869a8b48a9d14dd4324584"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Current_weighting_alpha_1/resnet18_bilinear_freeze_current_weighting_alpha_1.ipynb": {
+      "before": "005e2d8b947d8305dbcc77c5e5b12a2912bdbe5d9343c0275819b0838857f67f",
+      "after": "6b1cbedbec379baf2dfdc7e7df377c6438f893f1c652b0c7cc0f1b0e947bec4c"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/Light_weighting_alpha_0.5/resnet18_bilinear_freeze_light_weighting_alpha_0.5.ipynb": {
+      "before": "04e54cb93d74f9d7e5b9226e267c60841220761d670bd9f1e4ba4ae55b3fd200",
+      "after": "804b5a2c9c05b8f0ae1d2266afbe9a14045046a30b0868fbe0eb2d91347a1589"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/1_class_weighting/No_weighting_alpha_0/resnet18_bilinear_freeze_no_weighting_alpha_0.ipynb": {
+      "before": "b3d1acb7b26aa56f9e98b7b5559ba3d71012d651cff49331451dc82ef7d6d36f",
+      "after": "b63235294c55083be7e2a281dd591a7047d9cc0d3f43af39b67db45f7eb8770c"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/2_random_oversampling/Balance_to_majority/resnet18_bilinear_freeze_balance_to_majority.ipynb": {
+      "before": "6e837e9ac9f2d1aa4ac67a0ffb6ad5a75355d0f0eb2332fee1624b2494a0e06d",
+      "after": "b77cd7e9b4423ec63426db0f9363d1d6a37ca431329e11a52e46b60d076208e8"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Horizontal_flip/resnet18_bilinear_freeze_horizontal_flip.ipynb": {
+      "before": "19d9fa90915f02421b6c4187ae9d1949693e29f4ffd302f1aaca5bc3072357f7",
+      "after": "a195a2d127a4f4a9ec6a1f7b12fc69d8172fe82eebbc5619c93bdbee9bbdf792"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_180/resnet18_bilinear_freeze_rotation_180.ipynb": {
+      "before": "ef8a9d3a0d6fbd0d8c26f899f06a22b730ca04ca8563fc7e2862e2004f5e9588",
+      "after": "ef122576df10dd9aa18ce486b2b73cdb717bdab601b2d3a931b0be35af713161"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_270/resnet18_bilinear_freeze_rotation_270.ipynb": {
+      "before": "c126c1830110b3654883ef133d4ea8ca48fad03f5e4c34bf826b6b22b3831e2a",
+      "after": "714c60748b2f6687e2d052790ff4fa3c66064db099c06e0c30de4d89abb08bb4"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_90/resnet18_bilinear_freeze_rotation_90.ipynb": {
+      "before": "44d2fc06124b9cf5967e34a97f04cc19f821f6387b2eb6fa306f745cf44d5a3b",
+      "after": "e618ea9d5ec3ff26c6f9ae69dec6bc42df82edaab875991ec7b9e70f38ba5db8"
+    },
+    "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Vertical_flip/resnet18_bilinear_freeze_vertical_flip.ipynb": {
+      "before": "6b528d2b487eb71714022bdd87fa3b98ca554d5e78f90f63ef967a016c5ca91d",
+      "after": "d2a6334b128424fbaa0f4e267756bbd1f72e381b924e1a3c1fa7acf2bd25f9e1"
+    },
+    "4_input_resolution_comparison/efficientnet_b0_freeze_bilinear_resolution_224_vs_320.ipynb": {
+      "before": "317c2d47418fb06ce2328f07dd84d68f4659aa151881d46c9ea7824a69c41362",
+      "after": "03e5d433cb99ebed41ce15c64eb5a6bfe8dd68a8c67f9b529e91afaaf8185b78"
+    }
+  },
+  "notebooks": 46,
+  "planned_training_runs": 345,
+  "stage1_full_check_passed": true,
+  "archive_before_project_cleanup": "E:\\Microplastics-capstone\\archive\\pre_deduplication_migration_20261121T192120Z"
+}

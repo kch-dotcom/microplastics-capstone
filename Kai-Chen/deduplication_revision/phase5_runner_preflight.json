@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "smoke_only": true,
+  "training_runs": 0,
+  "input_images_hashed": 4100,
+  "training_manifests": 18,
+  "validation_rows": 674,
+  "test_rows": 772,
+  "matched_updates": 3285,
+  "directory": "E:\\Microplastics-capstone\\5_augmentation_strategy_and_data_efficiency\\5.1_augmentation_strategy_comparison\\smoke_runs\\runner_preflight\\runs\\20261122T002553063335Z"
+}

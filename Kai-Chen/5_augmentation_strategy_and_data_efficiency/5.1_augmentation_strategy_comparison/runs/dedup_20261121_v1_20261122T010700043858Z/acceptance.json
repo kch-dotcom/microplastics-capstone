@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "augment_train_only": true,
+  "evaluation_views": [
+    "original"
+  ],
+  "validation_prediction_rows": 674,
+  "test_prediction_rows": 772,
+  "training_runs": 24,
+  "primary_runs": 18,
+  "matched_new_runs": 6,
+  "balanced_primary_runs_reused": 3,
+  "checkpoints_loaded": 24,
+  "selected_scheme": "U1",
+  "probabilities_reaggregated": true,
+  "split_sha256": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a"
+}

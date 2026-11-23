@@ -1,0 +1,140 @@
+{
+  "dataset_version": "deduplicated_v1",
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+  "manifest_sha256": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a",
+  "classes": [
+    "hard",
+    "line",
+    "pellet",
+    "foam"
+  ],
+  "train_counts": {
+    "hard": 1746,
+    "line": 477,
+    "pellet": 317,
+    "foam": 114
+  },
+  "split_counts": {
+    "train": 2654,
+    "test": 772,
+    "validation": 674
+  },
+  "preprocessing": "RGB; median-border square padding; Pillow Bilinear",
+  "historical_test_access": true,
+  "recipe": "2_method_exploration/Bilinear/ResNet-18/Freeze_then_Fine-tune/resnet18_transfer_learning_bilinear.ipynb",
+  "recipe_sha256": "e9f349cacd7b43c313a614df3ec96edfbe430856e38fe34a316bedd30623a74e",
+  "backbone": "ResNet-18",
+  "strategy": "Freeze_then_Fine-tune",
+  "seed": 44,
+  "image_size": 224,
+  "epochs": 15,
+  "schedule": [
+    [
+      5,
+      true,
+      0.001
+    ],
+    [
+      10,
+      false,
+      0.0001
+    ]
+  ],
+  "batch_size": 32,
+  "optimizer": "Adam",
+  "pretrained_weights": "ImageNet1K_V1",
+  "criterion_weights": [
+    0.3800114691257477,
+    1.390985369682312,
+    2.09306001663208,
+    5.820175647735596
+  ],
+  "normalization": "ImageNet",
+  "smoke_only": false,
+  "evaluation_views": [
+    "original"
+  ],
+  "augment_train_only": true,
+  "train_entries": 2654,
+  "initial_state_sha256": "d6b991884486275ef62c7d368ee509e76c4e81a75d8900712469fcc2395f45cd",
+  "code_sha256": "374fdf3c9bdf7af2ecf4ada3332ef52626e47eebf2fa19a2ddb1334a1b7eddd7",
+  "source_hashes": {
+    "dataset_protocol.py": "da9598f80b731b5a61d73007b5731c98d6a445eb5db86ed3e50a4a162e8faa10",
+    "dedup_workflow.py": "374fdf3c9bdf7af2ecf4ada3332ef52626e47eebf2fa19a2ddb1334a1b7eddd7"
+  },
+  "python": "3.12.14",
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "tf32": false,
+  "amp": false,
+  "execution": "full image forward",
+  "weight_alpha": 1.0,
+  "augmentation": "random horizontal/vertical flips",
+  "oversampling": false,
+  "best_epoch": 5,
+  "validation": {
+    "macro_f1": 0.8434911470300999,
+    "accuracy": 0.8827893175074184,
+    "balanced_accuracy": 0.9281663084907956,
+    "per_class": {
+      "hard": {
+        "precision": 0.9805352798053528,
+        "recall": 0.8538135593220338,
+        "f1-score": 0.912797281993205,
+        "support": 472.0
+      },
+      "line": {
+        "precision": 0.9052631578947369,
+        "recall": 0.9772727272727273,
+        "f1-score": 0.9398907103825137,
+        "support": 88.0
+      },
+      "pellet": {
+        "precision": 0.6160714285714286,
+        "recall": 0.9078947368421053,
+        "f1-score": 0.7340425531914894,
+        "support": 76.0
+      },
+      "foam": {
+        "precision": 0.6607142857142857,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.7872340425531915,
+        "support": 38.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        403,
+        9,
+        43,
+        17
+      ],
+      [
+        1,
+        86,
+        0,
+        1
+      ],
+      [
+        6,
+        0,
+        69,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        37
+      ]
+    ],
+    "loss": 0.21624390827680579
+  },
+  "train_updates": 1245,
+  "total_train_reads": 39810,
+  "training_seconds": 129.73896299999615,
+  "checkpoint_sha256": "b080376023a0fa87bcb2a5fdc406d8f4bf4e1d2c9b0aba0eeb6aefddc412cc19",
+  "frozen_backbone_unchanged": false,
+  "classifier_updated": true,
+  "backbone_updated": true
+}

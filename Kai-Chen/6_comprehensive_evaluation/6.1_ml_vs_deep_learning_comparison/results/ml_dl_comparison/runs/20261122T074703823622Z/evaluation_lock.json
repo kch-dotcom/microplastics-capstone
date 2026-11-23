@@ -1,0 +1,1528 @@
+{
+  "files": {
+    "config.json": "ff9cd6cb93829b84a48afc0aeda2bad813a2dee6dd4b3e398fee9ae4ea48d1a5",
+    "dataset_audit.json": "dd2c0b3d3f47b8ab46b8639694972f15eb98cdf162069208fefcfadf1a5054cd",
+    "split_manifest.csv": "16f44dbebf8b2346f2065ff27af6620312d82b2308bce93c148d4f80d4f9340a",
+    "reuse_audit.json": "2a59af05fa80beb90e5a16739c43dc14c08ad1a7a7621c5208bfc5ebb12ca726",
+    "tuning.json": "74926ae7ddeb2ab1cce37580edf4c08c7535789c6f3cd8612f52f002a6d08a50",
+    "models\\ResNet-18_Freeze\\seed42\\validation_predictions.csv": "93e9f5820a24460973a804b6a338d984ef8256aedd68a05b61c4e0db36741df4",
+    "models\\ResNet-18_Freeze\\seed42\\result.json": "15387393948e48f7d0b857a3bc341f66c772b09e306f0e56eb18f6b13c9d42a6",
+    "models\\ResNet-18_Freeze\\seed42\\source.json": "a948de490b5031f8711b81070709999c6d6279bf907b7f0276e267f5afada919",
+    "models\\ResNet-18_Freeze\\seed42\\history.csv": "f786c0579cef99ad8d21c618bb966e05469917bc590a74ddbe036daf4897f800",
+    "models\\ResNet-18_Freeze\\seed43\\validation_predictions.csv": "de657ee8195764293f3ccd36a06d6677348283ae9a8add326e5dd18c616f33cb",
+    "models\\ResNet-18_Freeze\\seed43\\result.json": "73959db9285b977a91b456a6279d8af573ac5247d9302147c78f6d33fb0104f9",
+    "models\\ResNet-18_Freeze\\seed43\\source.json": "7feb5501a62e95ff8fdefaa49a88b62455acc716e3b518508cdd84800052a352",
+    "models\\ResNet-18_Freeze\\seed43\\history.csv": "f0e4fe86e6c7dac30c6b286c47e992c29335553d95131be2dbc678d9b6b2f319",
+    "models\\ResNet-18_Freeze\\seed44\\validation_predictions.csv": "0f16b1e39e6f51b43d5be252b8f124846df93fc3babf7bedda00ad1007a9e9d8",
+    "models\\ResNet-18_Freeze\\seed44\\result.json": "a2d8371a8f2f123f53eee9ae25d987d56a7b6a4e8cd8e1a3744caa2b5ecd5067",
+    "models\\ResNet-18_Freeze\\seed44\\source.json": "42c9025570b8dcd21dacf068d4c9fbce65d19c81c4a94d20b86b8f1b16c49ed0",
+    "models\\ResNet-18_Freeze\\seed44\\history.csv": "d0f8ddb0ca21ce5eeaec6120d972d4ef2a01c9c136a75cdf0dfbac3c040447c7",
+    "models\\ResNet-18_Fine-tune\\seed42\\validation_predictions.csv": "f5b944921af3e0bcc68ef52a57716ecd5fe83a9bf43aab84d421eb9c1dd05993",
+    "models\\ResNet-18_Fine-tune\\seed42\\result.json": "57a57b731e6d7723523724480c18b55899bee1f134d4f9557f13db7d0235f58f",
+    "models\\ResNet-18_Fine-tune\\seed42\\source.json": "3e154c18bda57242585ff620ee452b050e2d5867231791d21eae7c492a4b848a",
+    "models\\ResNet-18_Fine-tune\\seed42\\history.csv": "1ac86b2d03fa7f4688a577162bda31e3f9c5a75a00391a0eddcc1ddba57bebfc",
+    "models\\ResNet-18_Fine-tune\\seed43\\validation_predictions.csv": "9aea566593a09471ba455e3fad41b97b7281e2c7d4bac66025a8245c9a337a2f",
+    "models\\ResNet-18_Fine-tune\\seed43\\result.json": "4ffe83cc514344b9bb7a7f6ba12e2dc6fc936e1c7af9ebe9ffd70c2fcfa3519d",
+    "models\\ResNet-18_Fine-tune\\seed43\\source.json": "ecf77c4c890bc0e5b57d6a5db5fd2025f1c1fc3f8c9fd7ca6031918705926c5b",
+    "models\\ResNet-18_Fine-tune\\seed43\\history.csv": "42d95e8ad467fbd10913924f5e7a848f3e7e19e3cf01dc57fc8280b87ac3bedb",
+    "models\\ResNet-18_Fine-tune\\seed44\\validation_predictions.csv": "7f61ba1d0907a8239747f8c72a3300e363d2556c9f7454a5fc720313c86d6ac3",
+    "models\\ResNet-18_Fine-tune\\seed44\\result.json": "2fd8e46bc9e049d849049b597a5f623820adf460a201c3368c8c673b6d583557",
+    "models\\ResNet-18_Fine-tune\\seed44\\source.json": "cc5a4bcb19d8d9c9f0b3db3bce2a6198f05a5f48e6d0672f530ce0973497c8da",
+    "models\\ResNet-18_Fine-tune\\seed44\\history.csv": "533261dd0109493e54d6c9aea91a6413ca4589a736316fe2ff9a65c373cde67b",
+    "models\\EfficientNet-B0_Freeze\\seed42\\validation_predictions.csv": "b1563a4f9e393e758363d089a04ce795ff949c3fd2c0fabfe707d224abaaac27",
+    "models\\EfficientNet-B0_Freeze\\seed42\\result.json": "1d38e7d884bb7e9afcb428b9f5ee892b0d1398351165fb3003e690ac334f2bfc",
+    "models\\EfficientNet-B0_Freeze\\seed42\\source.json": "2753580b68b7241b59d32117b62e0f293bdf1e69889a4859f6402bef19364792",
+    "models\\EfficientNet-B0_Freeze\\seed42\\history.csv": "12a225b1da2f236f49ce2aafa1ddfda8e6281bb78a24e07f1e2cf63f0b466e61",
+    "models\\EfficientNet-B0_Freeze\\seed43\\validation_predictions.csv": "154a84275e508ec053b8bd7886b0d3a55ef129e279f69eb02f8f44f6f7e131fb",
+    "models\\EfficientNet-B0_Freeze\\seed43\\result.json": "c3f63613831d690d768e5b58e7abed8e96a724ce823113517cac476590fcfbf1",
+    "models\\EfficientNet-B0_Freeze\\seed43\\source.json": "45a6a6c8a7efe6d5387505c2968ecf1f6b10bea89a056701d3df6a4968630c1d",
+    "models\\EfficientNet-B0_Freeze\\seed43\\history.csv": "f08dbbf079cd9d0ec262598ed668737705a317b9a65c13dcb4d21c9ae1ac3106",
+    "models\\EfficientNet-B0_Freeze\\seed44\\validation_predictions.csv": "e53f10119c19f818f91eddd828d9f362c8712b8849189ccefb05c79f2ad753b7",
+    "models\\EfficientNet-B0_Freeze\\seed44\\result.json": "6c7dbacb981eeffe6c4242cfc29f2f1c78dde7208266c0277076db1224e586e9",
+    "models\\EfficientNet-B0_Freeze\\seed44\\source.json": "9a579f3d97bee6ab5e13ed0d3dba4be178ee70ec4a4217ac413d37b52b686ce4",
+    "models\\EfficientNet-B0_Freeze\\seed44\\history.csv": "7b7615237474c4f5ed90d24ee877f39fb241b58b7ecc3b2a4ef5fd98580f03fc",
+    "models\\EfficientNet-B0_Fine-tune\\seed42\\validation_predictions.csv": "29e8caf5d9998356aa0e67b5eef7cce3de906648f60b2b8eb8152fa07c3a6b4a",
+    "models\\EfficientNet-B0_Fine-tune\\seed42\\result.json": "5fe9ab0cdb914d4564bc11984e5bafb5a049a2cb86bb9f3f914a133b68087698",
+    "models\\EfficientNet-B0_Fine-tune\\seed42\\source.json": "073d2cc7d65c2c9234dffbdb06eb1a0f7f4193042ef9e446cadb9c6f924b6b8f",
+    "models\\EfficientNet-B0_Fine-tune\\seed42\\history.csv": "1e33370d90db22e150d820ea0b02d244e555ae3df3879c3d98dc3b621737dc51",
+    "models\\EfficientNet-B0_Fine-tune\\seed43\\validation_predictions.csv": "93aaa1f5171a9dc36e3d4d0cc53f72c376ea60dd757864e7d89768b00cef8800",
+    "models\\EfficientNet-B0_Fine-tune\\seed43\\result.json": "27a91d04c2d83a823e3239fbe65570ac2b2378dcd090c87e90062743d0fbf608",
+    "models\\EfficientNet-B0_Fine-tune\\seed43\\source.json": "256daf2b6be745c7b0e7e8e61fa32177c40213dda475dc84ef372b4c506b36bf",
+    "models\\EfficientNet-B0_Fine-tune\\seed43\\history.csv": "1cee016a00bb20ab9bd046bb3261026eed9fcf795cb55f8aaa1bc9442797d131",
+    "models\\EfficientNet-B0_Fine-tune\\seed44\\validation_predictions.csv": "0ae2518475b34efa696eb1d702c9173b01953cde40f2c8d7c0d71807eac048a1",
+    "models\\EfficientNet-B0_Fine-tune\\seed44\\result.json": "65c4aaf9c874835c91e9475595b7598579308bc7f198dae443a9e4837c1df0b8",
+    "models\\EfficientNet-B0_Fine-tune\\seed44\\source.json": "7875a345f7dae1827549b3015f7b9623fadac2b047333e36b007158a7854eee8",
+    "models\\EfficientNet-B0_Fine-tune\\seed44\\history.csv": "aa3adfe76edf37fee2feb696e0d8a8483543ab2e178d286f9fa597c964da8c73",
+    "models\\MobileViT-Small_Freeze\\seed42\\validation_predictions.csv": "a1fc45987e48b298ab17b7762c303ec2f5066b685912aee0d253428b52ee5e87",
+    "models\\MobileViT-Small_Freeze\\seed42\\result.json": "e6beb9c4d213a717b36c62d15bf4f87df67705b46a8007c2cab1e1dc66ef8825",
+    "models\\MobileViT-Small_Freeze\\seed42\\source.json": "a11f46b421f8765505a99ff285825ee5a84358136880e74813cd3c8f3cdb88f2",
+    "models\\MobileViT-Small_Freeze\\seed42\\history.csv": "8f938ada18b1a01fd1cb6b89f7386ff821825091423106f363ba216a40473d96",
+    "models\\MobileViT-Small_Freeze\\seed43\\validation_predictions.csv": "e379a11dcf4443f9297ebcef124dec736d6a5140deeaf3642c16ab03947a8cd9",
+    "models\\MobileViT-Small_Freeze\\seed43\\result.json": "4c206c4eaeed8cfa8ff0bb134039d40f1acbeaced60db590451cd8e41fbbfc22",
+    "models\\MobileViT-Small_Freeze\\seed43\\source.json": "290ff08aea177b9e9bee5607ba4ca13e6cea120149d61a8b1e735606ae958f58",
+    "models\\MobileViT-Small_Freeze\\seed43\\history.csv": "0d185abfd32a5594a5229b98ebb8516e5312cf25fe11aad27c2cfe4a873b0401",
+    "models\\MobileViT-Small_Freeze\\seed44\\validation_predictions.csv": "4e62d9198a20a4368724f64b61a848c8a05528394cf4190c17fe6193fa7c4e0e",
+    "models\\MobileViT-Small_Freeze\\seed44\\result.json": "19f50ce2a50dd419c3fb766d6b0abca83ae529af27ec169ccbb6ee38ee84934c",
+    "models\\MobileViT-Small_Freeze\\seed44\\source.json": "0fea9437fa6f0002700f97745de87ec8e45cd89d9e2ccd7f07750abdc59448d2",
+    "models\\MobileViT-Small_Freeze\\seed44\\history.csv": "45a3931e5cf15d4dd8cf814eef97866d12325f004e246720c97d478113a5e6d8",
+    "models\\MobileViT-Small_Fine-tune\\seed42\\validation_predictions.csv": "7edf80ab5b57e0b688e8831381c07984995541e979c10a3ddd11051b1c5ec1bd",
+    "models\\MobileViT-Small_Fine-tune\\seed42\\result.json": "1d33fc12465082422903f5e14f16824bedd427c0acd8cbf2ab7ac9d5d8c95d95",
+    "models\\MobileViT-Small_Fine-tune\\seed42\\source.json": "19ffbc10c90cf330380b6eb25c3c2365f53134dd1a3968d020d9cb66d7a0d9d5",
+    "models\\MobileViT-Small_Fine-tune\\seed42\\history.csv": "a21823406d080fbb4e9b2fbf2fd2d521586549b5746c86b3c28c3112db089876",
+    "models\\MobileViT-Small_Fine-tune\\seed43\\validation_predictions.csv": "2c7f6733bd43a9133d78951d739ee1c89a991960a656f862f73402302181a877",
+    "models\\MobileViT-Small_Fine-tune\\seed43\\result.json": "38b066dc477a0129a7d063c4025576a98bf3ad9376f2972d3e2258dcd0b6e8c7",
+    "models\\MobileViT-Small_Fine-tune\\seed43\\source.json": "ad1e316d239ead2aaae2413af43c67f40b66459a503166423cdeb912b45f4632",
+    "models\\MobileViT-Small_Fine-tune\\seed43\\history.csv": "d15fdf10393877f984417566f4b04541a80a26ac91cbcd87e35cc7ca21ebd24f",
+    "models\\MobileViT-Small_Fine-tune\\seed44\\validation_predictions.csv": "ccae76aea13457845f6213958c49cda261b1537462499e0fa976cc193727764f",
+    "models\\MobileViT-Small_Fine-tune\\seed44\\result.json": "27b884924af55bb1e64c08d9b57fc0d1bd45fff5a7a1808971ae99cfd754555b",
+    "models\\MobileViT-Small_Fine-tune\\seed44\\source.json": "8ad86fc571e2eadf496f7de66744fb77a57474177ab3044013563e405eb0fdf2",
+    "models\\MobileViT-Small_Fine-tune\\seed44\\history.csv": "2c6434126e1fe80577eaed7e281eca31f52df9eadf3af9ee4856a8ddbe5a8488",
+    "candidates\\RF\\config00\\seed42\\validation_predictions.csv": "2664d1500fd6fe385762b2c691f05a52eaaee55d3eb5bb39fac79c73ffcd224b",
+    "candidates\\RF\\config00\\seed42\\fit.json": "79e39fd7c3f97864c21b7ccfb081a93e6e1763a8ab0889deed0ba34083d15f31",
+    "candidates\\RF\\config00\\seed42\\model.joblib": "d6bc84f97057b788ce14bc510ea530f202d6bc36e9acbf1fe75a09f09a513a60",
+    "candidates\\RF\\config00\\seed43\\validation_predictions.csv": "06f3f444ac401d556b34f0a6d1cff957e5f016f19799586ce1ced398ff0bd16b",
+    "candidates\\RF\\config00\\seed43\\fit.json": "4928518c55d87c898e3e9ee9bec61dad5dfbcdb29deb1a2088abe3448007834d",
+    "candidates\\RF\\config00\\seed43\\model.joblib": "b9069016bac5801648ba988c326e84b2919aa4365dd5641676f7a17b6ae58637",
+    "candidates\\RF\\config00\\seed44\\validation_predictions.csv": "a8f5abe88932bd98e42f0df9c04cce3749524839616a4e1d4ce7f5dbae7858a3",
+    "candidates\\RF\\config00\\seed44\\fit.json": "14d989429839c142acca2504db4f1d0e7cc0985488ef77ddaf4deafe64087c83",
+    "candidates\\RF\\config00\\seed44\\model.joblib": "922fffbaffac5c8341aef1959756a7ccdf14ef972d52bac00a328d6399e3fb8d",
+    "candidates\\SVM\\config07\\seed0\\validation_predictions.csv": "8300ba275098a2a52a9f7d7acbabeff1bd9c8c49e8c05955f31f01c9763409a7",
+    "candidates\\SVM\\config07\\seed0\\fit.json": "784da5d8a188ab2a22bda93d93b686763e78f400407ec1ff581ca8cdaebc4a81",
+    "candidates\\SVM\\config07\\seed0\\model.joblib": "3bc6db97357ddf5cd04e8a24767b52d73bc3cc2236b9c704de65c41820ba94d0"
+  },
+  "records": [
+    {
+      "model": "ResNet-18_Freeze",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\ResNet-18_Freeze\\seed42",
+      "validation": {
+        "macro_f1": 0.8853430160327748,
+        "accuracy": 0.9243323442136498,
+        "balanced_accuracy": 0.9153175938691104,
+        "per_class": {
+          "hard": {
+            "precision": 0.967032967032967,
+            "recall": 0.9322033898305084,
+            "f1-score": 0.9492988133764833,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9444444444444444,
+            "recall": 0.9659090909090909,
+            "f1-score": 0.9550561797752809,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7469879518072289,
+            "recall": 0.8157894736842105,
+            "f1-score": 0.779874213836478,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.782608695652174,
+            "recall": 0.9473684210526315,
+            "f1-score": 0.8571428571428571,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            440,
+            5,
+            21,
+            6
+          ],
+          [
+            2,
+            85,
+            0,
+            1
+          ],
+          [
+            11,
+            0,
+            62,
+            3
+          ],
+          [
+            2,
+            0,
+            0,
+            36
+          ]
+        ],
+        "loss": 0.1989337640895609
+      }
+    },
+    {
+      "model": "ResNet-18_Freeze",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\ResNet-18_Freeze\\seed43",
+      "validation": {
+        "macro_f1": 0.8844585114074838,
+        "accuracy": 0.9213649851632048,
+        "balanced_accuracy": 0.9308171478387803,
+        "per_class": {
+          "hard": {
+            "precision": 0.9795918367346939,
+            "recall": 0.9152542372881356,
+            "f1-score": 0.9463307776560789,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9239130434782609,
+            "recall": 0.9659090909090909,
+            "f1-score": 0.9444444444444444,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.723404255319149,
+            "recall": 0.8947368421052632,
+            "f1-score": 0.8,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.7659574468085106,
+            "recall": 0.9473684210526315,
+            "f1-score": 0.8470588235294118,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            432,
+            7,
+            26,
+            7
+          ],
+          [
+            1,
+            85,
+            0,
+            2
+          ],
+          [
+            6,
+            0,
+            68,
+            2
+          ],
+          [
+            2,
+            0,
+            0,
+            36
+          ]
+        ],
+        "loss": 0.17871325465389182
+      }
+    },
+    {
+      "model": "ResNet-18_Freeze",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\ResNet-18_Freeze\\seed44",
+      "validation": {
+        "macro_f1": 0.8834906548032461,
+        "accuracy": 0.9198813056379822,
+        "balanced_accuracy": 0.9224566134133484,
+        "per_class": {
+          "hard": {
+            "precision": 0.96875,
+            "recall": 0.9194915254237288,
+            "f1-score": 0.9434782608695652,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9230769230769231,
+            "recall": 0.9545454545454546,
+            "f1-score": 0.9385474860335196,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.75,
+            "recall": 0.868421052631579,
+            "f1-score": 0.8048780487804879,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.7659574468085106,
+            "recall": 0.9473684210526315,
+            "f1-score": 0.8470588235294118,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            434,
+            7,
+            22,
+            9
+          ],
+          [
+            3,
+            84,
+            0,
+            1
+          ],
+          [
+            9,
+            0,
+            66,
+            1
+          ],
+          [
+            2,
+            0,
+            0,
+            36
+          ]
+        ],
+        "loss": 0.2056040146318562
+      }
+    },
+    {
+      "model": "ResNet-18_Fine-tune",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\ResNet-18_Fine-tune\\seed42",
+      "validation": {
+        "macro_f1": 0.9012512778740545,
+        "accuracy": 0.9436201780415431,
+        "balanced_accuracy": 0.9278850052712675,
+        "per_class": {
+          "hard": {
+            "precision": 0.9805194805194806,
+            "recall": 0.9597457627118644,
+            "f1-score": 0.9700214132762313,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9775280898876404,
+            "recall": 0.9886363636363636,
+            "f1-score": 0.9830508474576272,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7733333333333333,
+            "recall": 0.7631578947368421,
+            "f1-score": 0.7682119205298014,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.7916666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8837209302325582,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            2,
+            17,
+            0
+          ],
+          [
+            0,
+            87,
+            0,
+            1
+          ],
+          [
+            9,
+            0,
+            58,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.17041887593699398
+      }
+    },
+    {
+      "model": "ResNet-18_Fine-tune",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\ResNet-18_Fine-tune\\seed43",
+      "validation": {
+        "macro_f1": 0.8836382900804534,
+        "accuracy": 0.9480712166172107,
+        "balanced_accuracy": 0.9211945503203309,
+        "per_class": {
+          "hard": {
+            "precision": 0.9956616052060737,
+            "recall": 0.972457627118644,
+            "f1-score": 0.9839228295819936,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.925531914893617,
+            "recall": 0.9886363636363636,
+            "f1-score": 0.9560439560439561,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.9016393442622951,
+            "recall": 0.7236842105263158,
+            "f1-score": 0.8029197080291971,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6551724137931034,
+            "recall": 1.0,
+            "f1-score": 0.7916666666666666,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            459,
+            7,
+            6,
+            0
+          ],
+          [
+            0,
+            87,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            55,
+            19
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.20820034163602621
+      }
+    },
+    {
+      "model": "ResNet-18_Fine-tune",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\ResNet-18_Fine-tune\\seed44",
+      "validation": {
+        "macro_f1": 0.8658587858471674,
+        "accuracy": 0.9287833827893175,
+        "balanced_accuracy": 0.9143089570999919,
+        "per_class": {
+          "hard": {
+            "precision": 0.9933184855233853,
+            "recall": 0.9449152542372882,
+            "f1-score": 0.9685124864277959,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 1.0,
+            "recall": 0.9886363636363636,
+            "f1-score": 0.9942857142857143,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.6790123456790124,
+            "recall": 0.7236842105263158,
+            "f1-score": 0.7006369426751592,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            446,
+            0,
+            26,
+            0
+          ],
+          [
+            0,
+            87,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            55,
+            18
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.2141794441377577
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Freeze",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\EfficientNet-B0_Freeze\\seed42",
+      "validation": {
+        "macro_f1": 0.8846306861021325,
+        "accuracy": 0.9347181008902077,
+        "balanced_accuracy": 0.9334350417646582,
+        "per_class": {
+          "hard": {
+            "precision": 0.9910714285714286,
+            "recall": 0.940677966101695,
+            "f1-score": 0.9652173913043478,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9555555555555556,
+            "recall": 0.9772727272727273,
+            "f1-score": 0.9662921348314607,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7654320987654321,
+            "recall": 0.8157894736842105,
+            "f1-score": 0.7898089171974523,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6909090909090909,
+            "recall": 1.0,
+            "f1-score": 0.8172043010752689,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            444,
+            4,
+            19,
+            5
+          ],
+          [
+            1,
+            86,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            62,
+            11
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.15009264454946045
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Freeze",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\EfficientNet-B0_Freeze\\seed43",
+      "validation": {
+        "macro_f1": 0.8869367553091592,
+        "accuracy": 0.93026706231454,
+        "balanced_accuracy": 0.9308678331035601,
+        "per_class": {
+          "hard": {
+            "precision": 0.9843400447427293,
+            "recall": 0.9322033898305084,
+            "f1-score": 0.9575625680087051,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9456521739130435,
+            "recall": 0.9886363636363636,
+            "f1-score": 0.9666666666666667,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7411764705882353,
+            "recall": 0.8289473684210527,
+            "f1-score": 0.782608695652174,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.74,
+            "recall": 0.9736842105263158,
+            "f1-score": 0.8409090909090909,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            440,
+            5,
+            21,
+            6
+          ],
+          [
+            1,
+            87,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            63,
+            7
+          ],
+          [
+            0,
+            0,
+            1,
+            37
+          ]
+        ],
+        "loss": 0.19202059912435349
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Freeze",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\EfficientNet-B0_Freeze\\seed44",
+      "validation": {
+        "macro_f1": 0.8797740704846682,
+        "accuracy": 0.9272997032640949,
+        "balanced_accuracy": 0.9335465493471737,
+        "per_class": {
+          "hard": {
+            "precision": 0.9909502262443439,
+            "recall": 0.9279661016949152,
+            "f1-score": 0.9584245076586433,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9555555555555556,
+            "recall": 0.9772727272727273,
+            "f1-score": 0.9662921348314607,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7159090909090909,
+            "recall": 0.8289473684210527,
+            "f1-score": 0.7682926829268293,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.7037037037037037,
+            "recall": 1.0,
+            "f1-score": 0.8260869565217391,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            438,
+            4,
+            25,
+            5
+          ],
+          [
+            1,
+            86,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            63,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.15796526214584292
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Fine-tune",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\EfficientNet-B0_Fine-tune\\seed42",
+      "validation": {
+        "macro_f1": 0.7974156058882722,
+        "accuracy": 0.9154302670623146,
+        "balanced_accuracy": 0.8533802003081664,
+        "per_class": {
+          "hard": {
+            "precision": 0.9978213507625272,
+            "recall": 0.9703389830508474,
+            "f1-score": 0.9838882921589689,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9764705882352941,
+            "recall": 0.9431818181818182,
+            "f1-score": 0.9595375722543352,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7916666666666666,
+            "recall": 0.5,
+            "f1-score": 0.6129032258064516,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.4634146341463415,
+            "recall": 1.0,
+            "f1-score": 0.6333333333333333,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            458,
+            2,
+            10,
+            2
+          ],
+          [
+            1,
+            83,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            38,
+            38
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.34177297322700584
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Fine-tune",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\EfficientNet-B0_Fine-tune\\seed43",
+      "validation": {
+        "macro_f1": 0.8726291057950408,
+        "accuracy": 0.9421364985163204,
+        "balanced_accuracy": 0.9143849849971617,
+        "per_class": {
+          "hard": {
+            "precision": 0.9978213507625272,
+            "recall": 0.9703389830508474,
+            "f1-score": 0.9838882921589689,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9294117647058824,
+            "recall": 0.8977272727272727,
+            "f1-score": 0.9132947976878613,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.8823529411764706,
+            "recall": 0.7894736842105263,
+            "f1-score": 0.8333333333333334,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6129032258064516,
+            "recall": 1.0,
+            "f1-score": 0.76,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            458,
+            6,
+            8,
+            0
+          ],
+          [
+            0,
+            79,
+            0,
+            9
+          ],
+          [
+            1,
+            0,
+            60,
+            15
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.24347827642280456
+      }
+    },
+    {
+      "model": "EfficientNet-B0_Fine-tune",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\EfficientNet-B0_Fine-tune\\seed44",
+      "validation": {
+        "macro_f1": 0.8436389543523255,
+        "accuracy": 0.9183976261127597,
+        "balanced_accuracy": 0.8980795353174925,
+        "per_class": {
+          "hard": {
+            "precision": 0.9933035714285714,
+            "recall": 0.9427966101694916,
+            "f1-score": 0.967391304347826,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.8764044943820225,
+            "recall": 0.8863636363636364,
+            "f1-score": 0.8813559322033898,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7837837837837838,
+            "recall": 0.7631578947368421,
+            "f1-score": 0.7733333333333333,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6031746031746031,
+            "recall": 1.0,
+            "f1-score": 0.7524752475247525,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            445,
+            11,
+            16,
+            0
+          ],
+          [
+            2,
+            78,
+            0,
+            8
+          ],
+          [
+            1,
+            0,
+            58,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.2624025372119922
+      }
+    },
+    {
+      "model": "MobileViT-Small_Freeze",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\MobileViT-Small_Freeze\\seed42",
+      "validation": {
+        "macro_f1": 0.8501670878699552,
+        "accuracy": 0.8976261127596439,
+        "balanced_accuracy": 0.9076590503608791,
+        "per_class": {
+          "hard": {
+            "precision": 0.976905311778291,
+            "recall": 0.8961864406779662,
+            "f1-score": 0.9348066298342541,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.8817204301075269,
+            "recall": 0.9318181818181818,
+            "f1-score": 0.9060773480662984,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.6494845360824743,
+            "recall": 0.8289473684210527,
+            "f1-score": 0.7283236994219653,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.7254901960784313,
+            "recall": 0.9736842105263158,
+            "f1-score": 0.8314606741573034,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            423,
+            11,
+            34,
+            4
+          ],
+          [
+            6,
+            82,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            63,
+            10
+          ],
+          [
+            1,
+            0,
+            0,
+            37
+          ]
+        ],
+        "loss": 0.27212752640337445
+      }
+    },
+    {
+      "model": "MobileViT-Small_Freeze",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\MobileViT-Small_Freeze\\seed43",
+      "validation": {
+        "macro_f1": 0.8441349568034962,
+        "accuracy": 0.8887240356083086,
+        "balanced_accuracy": 0.9044810842591842,
+        "per_class": {
+          "hard": {
+            "precision": 0.9742990654205608,
+            "recall": 0.8834745762711864,
+            "f1-score": 0.9266666666666666,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.8723404255319149,
+            "recall": 0.9318181818181818,
+            "f1-score": 0.9010989010989011,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.6176470588235294,
+            "recall": 0.8289473684210527,
+            "f1-score": 0.7078651685393258,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.74,
+            "recall": 0.9736842105263158,
+            "f1-score": 0.8409090909090909,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            417,
+            12,
+            39,
+            4
+          ],
+          [
+            6,
+            82,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            63,
+            9
+          ],
+          [
+            1,
+            0,
+            0,
+            37
+          ]
+        ],
+        "loss": 0.2710914445849889
+      }
+    },
+    {
+      "model": "MobileViT-Small_Freeze",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\MobileViT-Small_Freeze\\seed44",
+      "validation": {
+        "macro_f1": 0.8484712040359409,
+        "accuracy": 0.9050445103857567,
+        "balanced_accuracy": 0.8992681047765794,
+        "per_class": {
+          "hard": {
+            "precision": 0.9751693002257337,
+            "recall": 0.9152542372881356,
+            "f1-score": 0.9442622950819672,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9111111111111111,
+            "recall": 0.9318181818181818,
+            "f1-score": 0.9213483146067416,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.6781609195402298,
+            "recall": 0.7763157894736842,
+            "f1-score": 0.7239263803680982,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6851851851851852,
+            "recall": 0.9736842105263158,
+            "f1-score": 0.8043478260869565,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            432,
+            8,
+            28,
+            4
+          ],
+          [
+            6,
+            82,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            59,
+            13
+          ],
+          [
+            1,
+            0,
+            0,
+            37
+          ]
+        ],
+        "loss": 0.24003426828575244
+      }
+    },
+    {
+      "model": "MobileViT-Small_Fine-tune",
+      "family": "DL",
+      "seed": 42,
+      "directory": "models\\MobileViT-Small_Fine-tune\\seed42",
+      "validation": {
+        "macro_f1": 0.85193119571628,
+        "accuracy": 0.9332344213649851,
+        "balanced_accuracy": 0.9006163328197226,
+        "per_class": {
+          "hard": {
+            "precision": 1.0,
+            "recall": 0.9661016949152542,
+            "f1-score": 0.9827586206896551,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9285714285714286,
+            "recall": 0.8863636363636364,
+            "f1-score": 0.9069767441860465,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.890625,
+            "recall": 0.75,
+            "f1-score": 0.8142857142857143,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.5428571428571428,
+            "recall": 1.0,
+            "f1-score": 0.7037037037037037,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            456,
+            6,
+            7,
+            3
+          ],
+          [
+            0,
+            78,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            57,
+            19
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.32904244155167445
+      }
+    },
+    {
+      "model": "MobileViT-Small_Fine-tune",
+      "family": "DL",
+      "seed": 43,
+      "directory": "models\\MobileViT-Small_Fine-tune\\seed43",
+      "validation": {
+        "macro_f1": 0.8428674789844063,
+        "accuracy": 0.9065281899109793,
+        "balanced_accuracy": 0.9205432446679102,
+        "per_class": {
+          "hard": {
+            "precision": 1.0,
+            "recall": 0.9046610169491526,
+            "f1-score": 0.949944382647386,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9195402298850575,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.9142857142857143,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7021276595744681,
+            "recall": 0.868421052631579,
+            "f1-score": 0.7764705882352941,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.5757575757575758,
+            "recall": 1.0,
+            "f1-score": 0.7307692307692307,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            427,
+            7,
+            28,
+            10
+          ],
+          [
+            0,
+            80,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            66,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.35239505552568123
+      }
+    },
+    {
+      "model": "MobileViT-Small_Fine-tune",
+      "family": "DL",
+      "seed": 44,
+      "directory": "models\\MobileViT-Small_Fine-tune\\seed44",
+      "validation": {
+        "macro_f1": 0.8119145051684649,
+        "accuracy": 0.8931750741839762,
+        "balanced_accuracy": 0.8872126145486984,
+        "per_class": {
+          "hard": {
+            "precision": 0.9953596287703016,
+            "recall": 0.9088983050847458,
+            "f1-score": 0.9501661129568106,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9382716049382716,
+            "recall": 0.8636363636363636,
+            "f1-score": 0.8994082840236687,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.6704545454545454,
+            "recall": 0.7763157894736842,
+            "f1-score": 0.7195121951219512,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.5135135135135135,
+            "recall": 1.0,
+            "f1-score": 0.6785714285714286,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            429,
+            5,
+            29,
+            9
+          ],
+          [
+            2,
+            76,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            59,
+            17
+          ],
+          [
+            0,
+            0,
+            0,
+            38
+          ]
+        ],
+        "loss": 0.3850916088835075
+      }
+    },
+    {
+      "model": "RF",
+      "family": "ML",
+      "seed": 42,
+      "directory": "candidates\\RF\\config00\\seed42",
+      "validation": {
+        "macro_f1": 0.8643854434877778,
+        "accuracy": 0.913946587537092,
+        "balanced_accuracy": 0.8505697023761252,
+        "per_class": {
+          "hard": {
+            "precision": 0.9279835390946503,
+            "recall": 0.9555084745762712,
+            "f1-score": 0.941544885177453,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9418604651162791,
+            "recall": 0.9204545454545454,
+            "f1-score": 0.9310344827586207,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.8125,
+            "recall": 0.6842105263157895,
+            "f1-score": 0.7428571428571429,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.8421052631578947,
+            "recall": 0.8421052631578947,
+            "f1-score": 0.8421052631578947,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            451,
+            5,
+            12,
+            4
+          ],
+          [
+            5,
+            81,
+            0,
+            2
+          ],
+          [
+            24,
+            0,
+            52,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            32
+          ]
+        ]
+      }
+    },
+    {
+      "model": "RF",
+      "family": "ML",
+      "seed": 43,
+      "directory": "candidates\\RF\\config00\\seed43",
+      "validation": {
+        "macro_f1": 0.8571111307342487,
+        "accuracy": 0.9094955489614244,
+        "balanced_accuracy": 0.8429314329738059,
+        "per_class": {
+          "hard": {
+            "precision": 0.9257731958762887,
+            "recall": 0.951271186440678,
+            "f1-score": 0.9383490073145245,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9418604651162791,
+            "recall": 0.9204545454545454,
+            "f1-score": 0.9310344827586207,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7878787878787878,
+            "recall": 0.6842105263157895,
+            "f1-score": 0.7323943661971831,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.8378378378378378,
+            "recall": 0.8157894736842105,
+            "f1-score": 0.8266666666666667,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            449,
+            5,
+            14,
+            4
+          ],
+          [
+            5,
+            81,
+            0,
+            2
+          ],
+          [
+            24,
+            0,
+            52,
+            0
+          ],
+          [
+            7,
+            0,
+            0,
+            31
+          ]
+        ]
+      }
+    },
+    {
+      "model": "RF",
+      "family": "ML",
+      "seed": 44,
+      "directory": "candidates\\RF\\config00\\seed44",
+      "validation": {
+        "macro_f1": 0.8687097296848274,
+        "accuracy": 0.9154302670623146,
+        "balanced_accuracy": 0.8616900494688184,
+        "per_class": {
+          "hard": {
+            "precision": 0.9352818371607515,
+            "recall": 0.9491525423728814,
+            "f1-score": 0.9421661409043113,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9425287356321839,
+            "recall": 0.9318181818181818,
+            "f1-score": 0.9371428571428572,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.7857142857142857,
+            "recall": 0.7236842105263158,
+            "f1-score": 0.7534246575342466,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.8421052631578947,
+            "recall": 0.8421052631578947,
+            "f1-score": 0.8421052631578947,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            448,
+            5,
+            15,
+            4
+          ],
+          [
+            4,
+            82,
+            0,
+            2
+          ],
+          [
+            21,
+            0,
+            55,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            32
+          ]
+        ]
+      }
+    },
+    {
+      "model": "SVM",
+      "family": "ML",
+      "seed": 0,
+      "directory": "candidates\\SVM\\config07\\seed0",
+      "validation": {
+        "macro_f1": 0.8242771991410958,
+        "accuracy": 0.9050445103857567,
+        "balanced_accuracy": 0.8230704119698321,
+        "per_class": {
+          "hard": {
+            "precision": 0.9359504132231405,
+            "recall": 0.9597457627118644,
+            "f1-score": 0.9476987447698745,
+            "support": 472.0
+          },
+          "line": {
+            "precision": 0.9142857142857143,
+            "recall": 0.7272727272727273,
+            "f1-score": 0.810126582278481,
+            "support": 88.0
+          },
+          "pellet": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8421052631578947,
+            "f1-score": 0.8648648648648649,
+            "support": 76.0
+          },
+          "foam": {
+            "precision": 0.6041666666666666,
+            "recall": 0.7631578947368421,
+            "f1-score": 0.6744186046511628,
+            "support": 38.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            453,
+            6,
+            8,
+            5
+          ],
+          [
+            10,
+            64,
+            0,
+            14
+          ],
+          [
+            12,
+            0,
+            64,
+            0
+          ],
+          [
+            9,
+            0,
+            0,
+            29
+          ]
+        ]
+      }
+    }
+  ],
+  "selection": [
+    {
+      "family": "ML",
+      "means": {
+        "RF": 0.8634021013022846,
+        "SVM": 0.8242771991410958
+      },
+      "selected": [
+        "RF"
+      ]
+    },
+    {
+      "family": "DL",
+      "means": {
+        "EfficientNet-B0_Fine-tune": 0.8378945553452128,
+        "EfficientNet-B0_Freeze": 0.8837805039653199,
+        "MobileViT-Small_Fine-tune": 0.8355710599563837,
+        "MobileViT-Small_Freeze": 0.8475910829031307,
+        "ResNet-18_Fine-tune": 0.8835827846005584,
+        "ResNet-18_Freeze": 0.8844307274145016
+      },
+      "selected": [
+        "ResNet-18_Freeze"
+      ]
+    }
+  ],
+  "test_used_for_selection": false,
+  "new_ml_test_evaluations_before_lock": 0,
+  "historical_dl_test_access": true
+}

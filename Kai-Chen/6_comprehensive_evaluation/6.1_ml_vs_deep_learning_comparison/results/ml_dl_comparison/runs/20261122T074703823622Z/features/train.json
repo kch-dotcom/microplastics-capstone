@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14",
+    "features": {
+      "dimension": 6142,
+      "hog": {
+        "orientations": 9,
+        "pixels_per_cell": [
+          16,
+          16
+        ],
+        "cells_per_block": [
+          2,
+          2
+        ],
+        "block_norm": "L2-Hys"
+      },
+      "lbp": {
+        "P": 8,
+        "R": 1,
+        "method": "uniform",
+        "bins": 10
+      },
+      "hsv_bins_per_channel": 16
+    },
+    "views": [
+      "original",
+      "horizontal",
+      "vertical",
+      "both"
+    ]
+  },
+  "sha256": "d96a9b1565451c0b0134e228ef2c635a030ea57d08824335491b03b109d94b92",
+  "entries_sha256": "ed9dda0516fb7160a3f5f2c2981751db969bd449a42496cb111c307adf107b5e"
+}

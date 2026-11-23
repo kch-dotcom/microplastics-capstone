@@ -1,0 +1,32 @@
+{
+  "selected_method": "Bilinear",
+  "decision": "practical project choice within existing 0.01 validation tolerance",
+  "highest_validation_mean_method": "Lanczos",
+  "gap_to_highest_validation_mean": 0.006053762531098239,
+  "equivalence_claim": false,
+  "training_runs_reused_and_verified": 21,
+  "new_training_runs": 0,
+  "test_metrics_used_for_selection": false,
+  "raw_directory": "1.3_image_dataset/original_data/deduplicated",
+  "image_directory": "1.3_image_dataset/Bilinear_deduplicated",
+  "manifest": "1.3_image_dataset/deduplication/dataset_manifest.csv",
+  "split_counts": {
+    "train": 2654,
+    "test": 772,
+    "validation": 674
+  },
+  "input": {
+    "color_mode": "RGB",
+    "square_padding": "median border color",
+    "size": [
+      224,
+      224
+    ],
+    "interpolation": "Pillow Bilinear"
+  },
+  "original_file_count": 4795,
+  "deduplicated_count": 4100,
+  "excluded_duplicate_copies": 695,
+  "historical_data_preserved": true,
+  "later_stages_migrated": true
+}

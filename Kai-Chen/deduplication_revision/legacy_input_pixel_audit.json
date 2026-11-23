@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "surviving_images_checked": 4100,
+  "legacy_pixel_differences": 4100,
+  "historical_resolution224_equal": 4100,
+  "historical_resolution320_equal": 4100,
+  "matches_recorded_20261103_differences": 4100,
+  "historical_5_1_input_files_hashed": 4795,
+  "historical_5_1_input_hashes_match": true,
+  "old_legacy_pipeline_origin": "not established; nominal Bilinear is insufficient to establish pixel identity",
+  "conclusion": "Phases 2,3,5 old/new comparisons include an input-preprocessing revision; phase 4 uses freshly rebuilt inputs in both historical and current runs."
+}

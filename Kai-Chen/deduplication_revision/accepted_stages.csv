@@ -1,0 +1,7 @@
+stage,training_runs,accepted_run,passed
+2,27,E:\Microplastics-capstone\2_method_exploration\runs\dedup_20261121_v1,True
+3,108,E:\Microplastics-capstone\3_class_imbalance_handling\runs\dedup_20261121_v1,True
+4,6,E:\Microplastics-capstone\4_input_resolution_comparison\runs\dedup_20261121_v1,True
+5.1,24,E:\Microplastics-capstone\5_augmentation_strategy_and_data_efficiency\5.1_augmentation_strategy_comparison\runs\dedup_20261121_v1_20261122T010700043858Z,True
+5.2,90,E:\Microplastics-capstone\5_augmentation_strategy_and_data_efficiency\5.2_data_efficiency_experiment\runs\dedup_20261121_v1_20261122T011234726202Z,True
+5.3,90,E:\Microplastics-capstone\5_augmentation_strategy_and_data_efficiency\5.3_fine_tuning_comparison\runs\dedup_20261121_v1_20261122T012316900340Z,True

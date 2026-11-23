@@ -1,0 +1,26 @@
+{
+  "test_evaluations_before_lock": 0,
+  "utc": "2026-11-22T01:06:14.581735+00:00",
+  "files": {
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed42\\best.pt": "4e0e234ef69ceec961a02c12411ca1d6809fdde336cb722ed4e115062a57d564",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed42\\result.json": "cf4472f0562213ff510e35139654ca449d8b8744b113102f349b781cfe456599",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed42\\validation_predictions.csv": "96eb96aa1df7277f2d409b5d0a4b4ae687f09bfaff4a9dd3d949927d8a2aecc0",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed43\\best.pt": "95db0c329a24148f8a23588e85ae7db3b0e61259fdaceb6f1cd9c902a63d74a2",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed43\\result.json": "31309e2c22ac09892e8f4415d884c9ad0c573cf1dee029a097e902f96efdb838",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed43\\validation_predictions.csv": "0fcae65302af4a0a456f2498660e4e9e35fe77925d0d09d36849e33be8db6bc9",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed44\\best.pt": "3c28f10a933fb2dc70eab7dbca081019fc49612e436d8401a07ab0b94f1037ac",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed44\\result.json": "85731a143db056aa04e827d2730c2e4840d08e448bcfa2e16c3f787fabc617aa",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size224\\seed44\\validation_predictions.csv": "4a8a72f3bff048c98a4e2b199ac738b60efcb4a7367cf00227ac044331dfbd91",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed42\\best.pt": "7d7b32a48b2892212b0270c1227de3108302aebc94aa40ccb6338c0e9491fb15",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed42\\result.json": "e1e06f86ae39b929b2dee5ebdb88e87b898e2008927acf826318848489b0e4cc",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed42\\validation_predictions.csv": "a3e76abf375c46f3bb3568b925c0a42ffd45ed50a87776b803a8960abfd6280f",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed43\\best.pt": "ecf48ce373a45a5a672613c18a56e9dc0686019734e1a5c4445c438e11d70f4e",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed43\\result.json": "3931227785f744ca23a8b53382ec759a7df2e68f84efb635fb6ed61dd6cfb560",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed43\\validation_predictions.csv": "6d394c0e7751ccccc31308746a64f0e2798b6cee9ab06c107fd23dbf29d977d3",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed44\\best.pt": "2216c5a99e7b6d0e82df3bc1c8e8439bbf2f59a0368953b28a7454084b898344",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed44\\result.json": "83dc14d74cc97d19b93f73a02115fde588c5b22a848ec73089b57ea389cd6a17",
+    "cases\\Bilinear\\EfficientNet-B0\\Freeze\\1_class_weighting\\No_weighting_alpha_0\\size320\\seed44\\validation_predictions.csv": "f975ff0ce38c9b85fa9ea40b6f82e21cb79358eb22872dd9eccccb671ce9c161",
+    "selection.json": "f0021853a86505f2da8808becd65b572127aa4bf78fc4fb841bd9107f7d993bb",
+    "config.json": "fb7c8d139554d453b53faa48226147513c8ab30abc9d8cc6a0536d9a0f44c0d1"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "directory": "E:\\Microplastics-capstone\\2_method_exploration\\runs\\dedup_20261121_v1",
+  "configuration": "2_method_exploration/Bilinear/ResNet-18/Fine-tune/resnet18_fine_tune_only_bilinear.ipynb",
+  "dataset_version": "deduplicated_v1",
+  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14"
+}
