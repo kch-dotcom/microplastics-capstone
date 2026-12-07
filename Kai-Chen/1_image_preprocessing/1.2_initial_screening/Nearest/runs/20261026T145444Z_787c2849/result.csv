@@ -1,2 +1,0 @@
-method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
-Nearest,42,20261026T145444Z_787c2849,13,0.886966277022956,0.9347181008902077,0.9351608750304111

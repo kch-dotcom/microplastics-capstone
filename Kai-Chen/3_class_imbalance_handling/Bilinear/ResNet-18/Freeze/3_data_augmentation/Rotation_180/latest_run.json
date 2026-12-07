@@ -1,6 +1,0 @@
-{
-  "directory": "E:\\Microplastics-capstone\\3_class_imbalance_handling\\runs\\dedup_20261121_v1",
-  "configuration": "3_class_imbalance_handling/Bilinear/ResNet-18/Freeze/3_data_augmentation/Rotation_180/resnet18_bilinear_freeze_rotation_180.ipynb",
-  "dataset_version": "deduplicated_v1",
-  "data_identity_sha256": "02b7094105a43b79cc8895a7dbfaa64ecab6ca1d7595423f885f7583f7a71a14"
-}

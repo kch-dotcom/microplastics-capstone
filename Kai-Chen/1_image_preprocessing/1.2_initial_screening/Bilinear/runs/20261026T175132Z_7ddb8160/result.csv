@@ -1,2 +1,0 @@
-method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
-Bilinear,44,20261026T175132Z_7ddb8160,10,0.891561131740083,0.9436201780415431,0.9057380788257238

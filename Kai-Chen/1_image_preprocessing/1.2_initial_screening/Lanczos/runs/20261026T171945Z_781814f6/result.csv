@@ -1,2 +1,0 @@
-method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
-Lanczos,43,20261026T171945Z_781814f6,9,0.8743099920427417,0.9362017804154302,0.918302955964642

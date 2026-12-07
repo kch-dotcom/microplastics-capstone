@@ -1,2 +1,0 @@
-method,seed,run_id,best_epoch,validation_macro_f1,validation_accuracy,validation_balanced_accuracy
-Mitchell-Netravali,43,20261026T173957Z_0f63cf0b,13,0.8570213873268198,0.9391691394658753,0.8995950247344092

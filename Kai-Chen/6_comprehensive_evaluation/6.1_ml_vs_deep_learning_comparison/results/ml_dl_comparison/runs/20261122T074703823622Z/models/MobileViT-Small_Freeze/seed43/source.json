@@ -1,5 +1,0 @@
-{
-  "directory": "E:\\Microplastics-capstone\\2_method_exploration\\runs\\dedup_20261121_v1\\cases\\Bilinear\\MobileViT-Small\\Freeze\\size224\\seed43",
-  "checkpoint": "E:\\Microplastics-capstone\\2_method_exploration\\runs\\dedup_20261121_v1\\cases\\Bilinear\\MobileViT-Small\\Freeze\\size224\\seed43\\best.pt",
-  "checkpoint_sha256": "e5eec2f03ab4da2e7e988d950c24e1b031d66ad6308fb77731257157f5f2f194"
-}

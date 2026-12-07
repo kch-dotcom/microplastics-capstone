@@ -1,8 +1,0 @@
-{
-  "primary_metric": "original-only per-original validation macro-F1",
-  "within_strategy_scheme_selection": "same .005 mean tolerance as 5.2; fewer entries then lower SD",
-  "paired_difference": "Fine-tune minus Freeze at the same fraction, scheme and seed",
-  "strategy_comparison": "report observed validation means and paired deltas; no significance claim or new equivalence threshold",
-  "test_gate": "all validation results and checkpoint hashes locked before any new test prediction",
-  "runtime": "full image forward/backward timing is not a matched denominator for cached Freeze-head timings"
-}
